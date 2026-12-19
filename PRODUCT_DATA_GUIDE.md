@@ -32,6 +32,8 @@ id,name,category,price,image,description,availability,featured
 
 ## 2. How to Add a New Product
 
+> **Starter Template Available:** A blank blueprint with all 8 columns and formatting reminders is provided at **`templates/products-template.csv`** (stored outside `public/` so it is never published on your live website). Copy it as a starting point, replace every `<...>` placeholder row with real inventory, and save it to `public/data/products.csv`.
+
 1. Make a quick backup copy of `public/data/products.csv` before large edits.
 2. Open `public/data/products.csv` in **Excel**, **Google Sheets**, **LibreOffice Calc**, **VS Code**, or **Notepad**.
 3. Scroll to the bottom and add a new row with a **unique `id`**:

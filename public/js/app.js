@@ -76,6 +76,15 @@
       metaDesc.setAttribute('content', String(CONFIG.SHOP_DESCRIPTION));
     }
 
+    var ogTitle = document.querySelector('meta[property="og:title"]');
+    if (ogTitle) ogTitle.setAttribute('content', document.title);
+    var ogDesc = document.querySelector('meta[property="og:description"]');
+    if (ogDesc && CONFIG.SHOP_DESCRIPTION) ogDesc.setAttribute('content', String(CONFIG.SHOP_DESCRIPTION));
+    var twTitle = document.querySelector('meta[name="twitter:title"]');
+    if (twTitle) twTitle.setAttribute('content', document.title);
+    var twDesc = document.querySelector('meta[name="twitter:description"]');
+    if (twDesc && CONFIG.SHOP_DESCRIPTION) twDesc.setAttribute('content', String(CONFIG.SHOP_DESCRIPTION));
+
     var fields = document.querySelectorAll('[data-shop-field]');
     fields.forEach(function (el) {
       var key = el.getAttribute('data-shop-field');

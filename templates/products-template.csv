@@ -1,0 +1,4 @@
+id,name,category,price,image,description,availability,featured
+ITEM-001,"<Product Name, Size>",<Category Name>,0,images/products/<product-slug>.jpg,"<Short customer-facing product description>",In Stock,true
+ITEM-002,"<Second Product Name, Size>",<Category Name>,0,images/products/<second-product-slug>.jpg,"<Short description. Wrap text containing commas in double quotes.>",In Stock,false
+ITEM-003,"<Out-of-Stock Example Name>",<Category Name>,0,images/products/<third-product-slug>.jpg,"<Replace every placeholder row with your real inventory before saving as public/data/products.csv>",Out of Stock,false

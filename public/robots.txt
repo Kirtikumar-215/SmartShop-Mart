@@ -1,0 +1,4 @@
+# SmartShop robots.txt
+User-agent: *
+Allow: /
+Disallow: /config/
