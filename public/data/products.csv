@@ -1,48 +1,361 @@
-id,name,category,price,image,description,availability,featured
-P001,Colgate Strong Teeth Toothpaste 200g,Oral Care,120,images/products/colgate-strong-teeth.svg,"Calcium-boost toothpaste for stronger teeth and fresh breath, suitable for daily family use.",In Stock,true
-P002,Closeup Everfresh Red Gel 150g,Oral Care,105,images/products/closeup-everfresh.svg,"Menthol-infused red gel toothpaste offering long-lasting fresh breath and gentle cleaning.",In Stock,false
-P003,Pepsodent Germicheck Toothpaste 200g,Oral Care,112,images/products/pepsodent-germicheck.svg,"Cavity-protection formula designed to fight everyday germs for up to 12 hours.",In Stock,false
-P004,Sensodyne Fresh Mint Toothpaste 70g,Oral Care,145,images/products/sensodyne-fresh-mint.svg,"Dentist-recommended daily toothpaste formulated to relieve tooth sensitivity.",In Stock,false
-P005,Oral-B Shiny Clean Toothbrush (Pack of 4),Oral Care,95,images/products/oral-b-toothbrush.svg,"Soft rounded bristles for gentle gum care and effective everyday plaque removal.",In Stock,false
-P006,Lux Velvet Touch Soap (Pack of 3),Bath & Body,135,images/products/lux-velvet-touch.svg,"Fragrant beauty soap enriched with floral oils for soft, smooth skin after every bath.",In Stock,true
-P007,Dove Cream Beauty Bathing Bar (Pack of 3),Bath & Body,195,images/products/dove-cream-bar.svg,"Mild cleanser with moisturizing cream to keep skin hydrated and gentle all day.",In Stock,true
-P008,Lifebuoy Total 10 Soap (Pack of 4),Bath & Body,140,images/products/lifebuoy-total-10.svg,"Trusted family bathing bar crafted for thorough cleansing and everyday protection.",In Stock,false
-P009,Dettol Original Bathing Soap (Pack of 4),Bath & Body,168,images/products/dettol-original-soap.svg,"Classic fresh-scent germ protection soap ideal for everyday hygiene.",In Stock,false
-P010,Dettol Liquid Handwash Refill 750ml,Bath & Body,115,images/products/dettol-handwash-refill.svg,"Hygienic pH-balanced liquid handwash refill pouch with fresh pine fragrance.",In Stock,false
-P011,Head & Shoulders Cool Menthol Shampoo 340ml,Hair Care,315,images/products/head-shoulders-menthol.svg,"Refreshing anti-dandruff shampoo with cooling menthol for clean, flake-free hair.",In Stock,true
-P012,Clinic Plus Strong & Long Shampoo 340ml,Hair Care,225,images/products/clinic-plus-shampoo.svg,"Milk protein formula that gently cleanses and nourishes hair from root to tip.",In Stock,false
-P013,Pantene Silky Smooth Care Shampoo 340ml,Hair Care,295,images/products/pantene-silky-smooth.svg,"Pro-vitamin nourishing shampoo that helps tame frizz and restore smooth shine.",In Stock,false
-P014,Parachute 100% Pure Coconut Oil 500ml,Hair Care,210,images/products/parachute-coconut-oil.svg,"Classic pure coconut hair oil with natural aroma for deep conditioning care.",In Stock,false
-P015,Dabur Amla Hair Oil 275ml,Hair Care,165,images/products/dabur-amla-oil.svg,"Enriched with amla extracts to keep hair looking dark, thick, and healthy.",In Stock,false
-P016,Pond's White Beauty Day Cream 50g,Skin Care,220,images/products/ponds-day-cream.svg,"Lightweight matte daily cream that evens skin tone and provides smooth hydration.",In Stock,true
-P017,Vaseline Intensive Care Cocoa Lotion 400ml,Skin Care,340,images/products/vaseline-cocoa-lotion.svg,"Deep-moisturizing body lotion with cocoa butter for dry and dull skin.",In Stock,false
-P018,Nivea Soft Light Moisturiser 200ml,Skin Care,285,images/products/nivea-soft-cream.svg,"Fast-absorbing everyday cream with vitamin E and jojoba oil for face, hands, and body.",In Stock,false
-P019,Himalaya Purifying Neem Face Wash 150ml,Skin Care,199,images/products/himalaya-neem-facewash.svg,"Soap-free herbal gel face wash with neem and turmeric to gently remove impurities.",Out of Stock,false
-P020,Dettol Antiseptic Liquid 250ml,Personal Care,152,images/products/dettol-antiseptic-liquid.svg,"Multi-purpose antiseptic solution for first aid, personal hygiene, and surface care.",In Stock,true
-P021,Nivea Fresh Active Deodorant Spray 150ml,Personal Care,240,images/products/nivea-fresh-deo.svg,"Crisp long-lasting body deodorant with ocean extracts for all-day freshness.",In Stock,false
-P022,"Whisper Ultra Clean Pads (XL, Pack of 15)",Personal Care,185,images/products/whisper-ultra-clean.svg,"Comfortable everyday sanitary pads with rapid absorption and secure fit.",In Stock,false
-P023,Gillette Guard Razor with 3 Blades,Personal Care,75,images/products/gillette-guard-razor.svg,"Simple, safe single-blade shaving razor with flexible pivoting head.",In Stock,false
-P024,Surf Excel Easy Wash Detergent 1kg,Home Cleaning,145,images/products/surf-excel-easy-wash.svg,"Stain-fighting laundry detergent powder that cleans tough spots even in quick wash.",In Stock,true
-P025,Vim Dishwash Gel Lemon 500ml,Home Cleaning,118,images/products/vim-dishwash-gel.svg,"Concentrated lemon dishwashing liquid that cuts grease cleanly with gentle fragrance.",In Stock,true
-P026,Harpic Power Plus Toilet Cleaner 1L,Home Cleaning,215,images/products/harpic-power-plus.svg,"Thick blue disinfectant formula for sparkling clean and odor-free bathrooms.",In Stock,false
-P027,Lizol Disinfectant Floor Cleaner Citrus 1L,Home Cleaning,205,images/products/lizol-floor-cleaner.svg,"Multi-surface floor cleaner leaving rooms hygienically clean with fresh citrus scent.",In Stock,false
-P028,Colin Glass & Surface Cleaner 500ml,Home Cleaning,108,images/products/colin-glass-cleaner.svg,"Streak-free shine spray for windows, mirrors, kitchen counters, and appliances.",In Stock,false
-P029,Tata Salt Vacuum Evaporated 1kg,Grocery,28,images/products/tata-salt.svg,"Iodized pure white cooking salt essential for every Indian kitchen.",In Stock,true
-P030,Aashirvaad Shudh Chakki Atta 5kg,Grocery,245,images/products/aashirvaad-atta.svg,"Whole wheat stone-ground flour for soft, fluffy everyday rotis and parathas.",In Stock,true
-P031,Fortune Sunlite Refined Sunflower Oil 1L,Grocery,148,images/products/fortune-sunflower-oil.svg,"Light, neutral cooking oil rich in vitamin E for everyday frying and sauteing.",In Stock,false
-P032,India Gate Basmati Rice Classic 1kg,Grocery,160,images/products/india-gate-basmati.svg,"Aged long-grain aromatic basmati rice ideal for pulao, jeera rice, and biryani.",In Stock,false
-P033,Tata Sampann Unpolished Toor Dal 1kg,Grocery,185,images/products/tata-toor-dal.svg,"Protein-rich unpolished yellow pigeon peas with natural taste and fast cooking.",In Stock,false
-P034,Amul Pure Ghee 500ml,Grocery,335,images/products/amul-pure-ghee.svg,"Traditional aromatic clarified butter made from fresh dairy cream.",Out of Stock,false
-P035,Parle-G Gold Biscuits 1kg,Snacks & Food,110,images/products/parle-g-gold.svg,"Classic crisp glucose biscuits loved with morning tea and evening snacks.",In Stock,true
-P036,Britannia Good Day Cashew Cookies 600g,Snacks & Food,125,images/products/good-day-cashew.svg,"Rich buttery cookies baked with crunchy cashew pieces for teatime sharing.",In Stock,false
-P037,Maggi 2-Minute Masala Noodles (Pack of 6),Snacks & Food,84,images/products/maggi-masala-noodles.svg,"Family pack of classic instant noodles with signature masala tastemaker.",In Stock,true
-P038,Haldiram's Aloo Bhujia 400g,Snacks & Food,115,images/products/haldirams-aloo-bhujia.svg,"Crispy spiced potato-and-gram-flour namkeen snack ready to serve anytime.",In Stock,false
-P039,Kissan Fresh Tomato Ketchup 500g,Snacks & Food,98,images/products/kissan-tomato-ketchup.svg,"Tangy-sweet tomato ketchup squeeze pouch perfect for snacks and sandwiches.",In Stock,false
-P040,Tata Tea Gold Leaf Tea 500g,Beverages,295,images/products/tata-tea-gold.svg,"Rich blend of Assam CTC and gently rolled long leaves for fragrant chai.",In Stock,true
-P041,Brooke Bond Red Label Tea 500g,Beverages,265,images/products/red-label-tea.svg,"Strong, balanced everyday black tea brewed for warmth and rich aroma.",In Stock,false
-P042,Bru Instant Coffee Jar 100g,Beverages,225,images/products/bru-instant-coffee.svg,"Smooth coffee-chicory blend that dissolves quickly in hot milk or water.",In Stock,false
-P043,Real Fruit Power Mixed Fruit Juice 1L,Beverages,130,images/products/real-mixed-fruit.svg,"Refreshing tetra-pack fruit beverage combining nine classic fruit flavors.",In Stock,false
-P044,Scotch-Brite Scrub Pad (Pack of 3),Household Essentials,65,images/products/scotch-brite-scrub.svg,"Durable stainless-steel-safe kitchen scrub pads for stubborn cookware grime.",In Stock,false
-P045,Goodknight Gold Flash Liquid Refill 45ml,Household Essentials,82,images/products/goodknight-refill.svg,"Effective mosquito repellent liquid refill compatible with standard vaporizer units.",Out of Stock,false
-P046,Duracell AA Alkaline Batteries (Pack of 4),Household Essentials,165,images/products/duracell-aa.svg,"Long-lasting everyday alkaline batteries for remotes, clocks, and torches.",In Stock,false
-P047,Origami Soft Tissue Paper Box (100 Pulls),Household Essentials,92,images/products/origami-tissues.svg,"Soft 2-ply facial tissue box suitable for home desks, dining tables, and cars.",In Stock,false
+﻿id,name,category,price,image,description,availability,featured
+P001,Himalaya Purifying Neem Face Wash 100ml,Personal Care,145,,Himalaya personal care product. Pack size and variant are shown in the product name.,In Stock,TRUE
+P002,Garnier Men Acno Fight Face Wash 100g,Personal Care,185,,Garnier personal care product. Pack size and variant are shown in the product name.,In Stock,TRUE
+P003,Nivea Men Deep Impact Face Wash 100g,Personal Care,210,,Nivea personal care product. Pack size and variant are shown in the product name.,In Stock,TRUE
+P004,Pond's Pure Detox Face Wash 100g,Personal Care,165,,Pond's personal care product. Pack size and variant are shown in the product name.,In Stock,TRUE
+P005,Clean & Clear Foaming Face Wash 100ml,Personal Care,155,,Clean personal care product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P006,Simple Refreshing Facial Wash 150ml,Personal Care,385,,Simple personal care product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P007,Himalaya Gentle Hydrating Face Wash 100ml,Personal Care,145,,Himalaya personal care product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P008,Garnier Bright Complete Face Wash 100g,Personal Care,190,,Garnier personal care product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P009,Nivea Soft Moisturising Cream 100ml,Personal Care,220,,Nivea personal care product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P010,Pond's Super Light Gel 100g,Personal Care,299,,Pond's personal care product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P011,Vaseline Intensive Care Deep Restore Lotion 200ml,Personal Care,245,,Vaseline personal care product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P012,Nivea Nourishing Body Milk 200ml,Personal Care,275,,Nivea personal care product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P013,Joy Honey & Almonds Body Lotion 200ml,Personal Care,190,,Joy personal care product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P014,Himalaya Cocoa Butter Body Lotion 200ml,Personal Care,220,,Himalaya personal care product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P015,Boroplus Doodh Kesar Body Lotion 200ml,Personal Care,185,,Boroplus personal care product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P016,Vaseline Healthy Bright Lotion 200ml,Personal Care,235,,Vaseline personal care product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P017,Nivea Creme Tin 60ml,Personal Care,125,,Nivea personal care product. Pack size and variant are shown in the product name.,Out of Stock,FALSE
+P018,Boroline Antiseptic Ayurvedic Cream 20g,Personal Care,45,,Boroline personal care product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P019,Vicco Turmeric Skin Cream 30g,Personal Care,95,,Vicco personal care product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P020,Fair & Lovely Advanced Multivitamin Cream 50g,Personal Care,120,,Fair personal care product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P021,Pond's Age Miracle Day Cream 50g,Personal Care,599,,Pond's personal care product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P022,Lakme Peach Milk Moisturizer 120ml,Personal Care,275,,Lakme personal care product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P023,Biotique Morning Nectar Moisturizer 120ml,Personal Care,230,,Biotique personal care product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P024,Mamaearth Vitamin C Face Cream 50g,Personal Care,399,,Mamaearth personal care product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P025,Nivea Lip Balm Original Care 4.8g,Personal Care,170,,Nivea personal care product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P026,Vaseline Lip Therapy Original 10g,Personal Care,125,,Vaseline personal care product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P027,Himalaya Lip Balm 10g,Personal Care,45,,Himalaya personal care product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P028,Maybelline Baby Lips Lip Balm 4g,Personal Care,190,,Maybelline personal care product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P029,Gillette Mach3 Razor Handle,Personal Care,299,,Gillette personal care product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P030,Gillette Presto Disposable Razor Pack of 5,Personal Care,110,,Gillette personal care product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P031,Veet Pure Hair Removal Cream 50g,Personal Care,110,,Veet personal care product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P032,Fem Gold Creme Bleach 24g,Personal Care,95,,Fem personal care product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P033,Park Avenue Good Morning Body Spray 150ml,Personal Care,220,,Park personal care product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P034,Engage W2 Perfume Spray 120ml,Personal Care,210,,Engage personal care product. Pack size and variant are shown in the product name.,Out of Stock,FALSE
+P035,Denver Hamilton Deodorant 165ml,Personal Care,220,,Denver personal care product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P036,Wild Stone Code Steel Deodorant 120ml,Personal Care,190,,Wild personal care product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P037,Colgate Strong Teeth Toothpaste 200g,Oral Care,120,,Colgate oral care product. Pack size and variant are shown in the product name.,In Stock,TRUE
+P038,Colgate Total Advanced Health 150g,Oral Care,175,,Colgate oral care product. Pack size and variant are shown in the product name.,In Stock,TRUE
+P039,Colgate MaxFresh Red Gel 150g,Oral Care,145,,Colgate oral care product. Pack size and variant are shown in the product name.,In Stock,TRUE
+P040,Colgate Visible White Toothpaste 100g,Oral Care,145,,Colgate oral care product. Pack size and variant are shown in the product name.,In Stock,TRUE
+P041,Closeup Everfresh Red Gel 150g,Oral Care,105,,Closeup oral care product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P042,Closeup Deep Action Menthol Fresh 150g,Oral Care,115,,Closeup oral care product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P043,Pepsodent Germicheck Toothpaste 200g,Oral Care,112,,Pepsodent oral care product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P044,Pepsodent Whitening Toothpaste 150g,Oral Care,105,,Pepsodent oral care product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P045,Sensodyne Fresh Mint Toothpaste 70g,Oral Care,145,,Sensodyne oral care product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P046,Sensodyne Repair & Protect 70g,Oral Care,185,,Sensodyne oral care product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P047,Oral-B Pro-Health Toothpaste 100g,Oral Care,135,,Oral-B oral care product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P048,Dabur Red Paste 200g,Oral Care,125,,Dabur oral care product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P049,Patanjali Dant Kanti Toothpaste 200g,Oral Care,95,,Patanjali oral care product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P050,Vicco Vajradanti Paste 100g,Oral Care,95,,Vicco oral care product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P051,Meswak Herbal Toothpaste 100g,Oral Care,115,,Meswak oral care product. Pack size and variant are shown in the product name.,Out of Stock,FALSE
+P052,Colgate Kids Barbie Toothpaste 80g,Oral Care,105,,Colgate oral care product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P053,Oral-B Shiny Clean Toothbrush Medium,Oral Care,65,,Oral-B oral care product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P054,Oral-B Pro-Health Toothbrush Soft,Oral Care,95,,Oral-B oral care product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P055,Colgate Zig Zag Toothbrush Medium,Oral Care,45,,Colgate oral care product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P056,Colgate Slim Soft Toothbrush,Oral Care,85,,Colgate oral care product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P057,Pepsodent Expert Protection Toothbrush,Oral Care,55,,Pepsodent oral care product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P058,Sensodyne Sensitive Toothbrush Soft,Oral Care,115,,Sensodyne oral care product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P059,Oral-B Floss Action Electric Brush Head,Oral Care,499,,Oral-B oral care product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P060,Colgate Plax Fresh Tea Mouthwash 250ml,Oral Care,145,,Colgate oral care product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P061,Listerine Cool Mint Mouthwash 250ml,Oral Care,175,,Listerine oral care product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P062,Listerine Fresh Burst Mouthwash 250ml,Oral Care,175,,Listerine oral care product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P063,Colgate Plax Complete Care Mouthwash 500ml,Oral Care,245,,Colgate oral care product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P064,Dabur Red Mouthwash 250ml,Oral Care,125,,Dabur oral care product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P065,Oral-B Essential Floss 50m,Oral Care,175,,Oral-B oral care product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P066,Colgate Total Dental Floss 25m,Oral Care,145,,Colgate oral care product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P067,GUM Soft Picks 40 Count,Oral Care,299,,GUM oral care product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P068,Tongue Cleaner Stainless Steel,Oral Care,35,,Tongue oral care product. Pack size and variant are shown in the product name.,Out of Stock,FALSE
+P069,Colgate Cibaca Tooth Powder 100g,Oral Care,55,,Colgate oral care product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P070,Vicco Vajradanti Powder 100g,Oral Care,95,,Vicco oral care product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P071,Dabur Meswak Toothpaste 150g,Oral Care,125,,Dabur oral care product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P072,Oral-B Kids Toothbrush Extra Soft,Oral Care,75,,Oral-B oral care product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P073,Lux Velvet Touch Soap Pack of 3,Bath & Body,135,,Lux bath & body product. Pack size and variant are shown in the product name.,In Stock,TRUE
+P074,Lux Soft Glow Soap Pack of 4,Bath & Body,160,,Lux bath & body product. Pack size and variant are shown in the product name.,In Stock,TRUE
+P075,Dove Cream Beauty Bathing Bar Pack of 3,Bath & Body,195,,Dove bath & body product. Pack size and variant are shown in the product name.,In Stock,TRUE
+P076,Dove Shea Butter Soap 100g,Bath & Body,65,,Dove bath & body product. Pack size and variant are shown in the product name.,In Stock,TRUE
+P077,Lifebuoy Total 10 Soap Pack of 4,Bath & Body,140,,Lifebuoy bath & body product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P078,Lifebuoy Lemon Fresh Soap 100g,Bath & Body,38,,Lifebuoy bath & body product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P079,Dettol Original Germ Protection Soap Pack of 4,Bath & Body,155,,Dettol bath & body product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P080,Dettol Cool Soap 125g,Bath & Body,48,,Dettol bath & body product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P081,Cinthol Original Soap Pack of 3,Bath & Body,105,,Cinthol bath & body product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P082,Cinthol Lime Soap 100g,Bath & Body,40,,Cinthol bath & body product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P083,Godrej No.1 Sandal Turmeric Soap Pack of 4,Bath & Body,95,,Godrej bath & body product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P084,Godrej Protekt Germ Protection Soap 125g,Bath & Body,48,,Godrej bath & body product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P085,Pears Pure & Gentle Soap 125g,Bath & Body,78,,Pears bath & body product. Pack size and variant are shown in the product name.,Out of Stock,FALSE
+P086,Pears Soft & Fresh Soap 100g,Bath & Body,65,,Pears bath & body product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P087,Medimix Ayurvedic Classic Soap 125g,Bath & Body,45,,Medimix bath & body product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P088,Mysore Sandal Soap 75g,Bath & Body,65,,Mysore bath & body product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P089,Santoor Sandal & Turmeric Soap Pack of 4,Bath & Body,120,,Santoor bath & body product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P090,Fiama Gel Bar Blackcurrant 125g,Bath & Body,55,,Fiama bath & body product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P091,Vivel Aloe Vera Soap 100g,Bath & Body,35,,Vivel bath & body product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P092,Himalaya Neem & Turmeric Soap 125g,Bath & Body,45,,Himalaya bath & body product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P093,Nivea Creme Soft Soap 100g,Bath & Body,55,,Nivea bath & body product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P094,Hamam Neem Tulsi Soap 100g,Bath & Body,38,,Hamam bath & body product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P095,Savlon Glycerin Soap 125g,Bath & Body,48,,Savlon bath & body product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P096,Chandrika Ayurvedic Soap 75g,Bath & Body,32,,Chandrika bath & body product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P097,Dove Deeply Nourishing Body Wash 250ml,Bath & Body,235,,Dove bath & body product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P098,Nivea Creme Soft Shower Gel 250ml,Bath & Body,225,,Nivea bath & body product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P099,Palmolive Aroma Absolute Relax Shower Gel 250ml,Bath & Body,225,,Palmolive bath & body product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P100,Fiama Blackcurrant & Bearberry Shower Gel 250ml,Bath & Body,210,,Fiama bath & body product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P101,Dettol Original Shower Gel 250ml,Bath & Body,190,,Dettol bath & body product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P102,Pears Pure & Gentle Body Wash 250ml,Bath & Body,195,,Pears bath & body product. Pack size and variant are shown in the product name.,Out of Stock,FALSE
+P103,Engage W2 Perfume Body Spray 150ml,Bath & Body,210,,Engage bath & body product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P104,Fogg Scent Xpressio Body Spray 120ml,Bath & Body,225,,Fogg bath & body product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P105,Nivea Fresh Active Deodorant 150ml,Bath & Body,220,,Nivea bath & body product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P106,Rexona Shower Fresh Deodorant 150ml,Bath & Body,185,,Rexona bath & body product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P107,Old Spice Original Deodorant 150ml,Bath & Body,230,,Old bath & body product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P108,Yardley English Lavender Talc 250g,Bath & Body,185,,Yardley bath & body product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P109,Head & Shoulders Smooth & Silky Shampoo 180ml,Hair Care,220,,Head hair care product. Pack size and variant are shown in the product name.,In Stock,TRUE
+P110,Head & Shoulders Cool Menthol Shampoo 180ml,Hair Care,220,,Head hair care product. Pack size and variant are shown in the product name.,In Stock,TRUE
+P111,Clinic Plus Strong & Long Shampoo 340ml,Hair Care,195,,Clinic hair care product. Pack size and variant are shown in the product name.,In Stock,TRUE
+P112,Sunsilk Black Shine Shampoo 180ml,Hair Care,125,,Sunsilk hair care product. Pack size and variant are shown in the product name.,In Stock,TRUE
+P113,Dove Intense Repair Shampoo 180ml,Hair Care,205,,Dove hair care product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P114,Dove Daily Shine Shampoo 180ml,Hair Care,195,,Dove hair care product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P115,Pantene Advanced Hair Fall Solution Shampoo 180ml,Hair Care,195,,Pantene hair care product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P116,Pantene Lively Clean Shampoo 180ml,Hair Care,195,,Pantene hair care product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P117,Tresemme Keratin Smooth Shampoo 190ml,Hair Care,235,,Tresemme hair care product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P118,Tresemme Hair Fall Defense Shampoo 190ml,Hair Care,225,,Tresemme hair care product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P119,L'Oreal Paris Total Repair 5 Shampoo 180ml,Hair Care,245,,L'Oreal hair care product. Pack size and variant are shown in the product name.,Out of Stock,FALSE
+P120,Garnier Fructis Long & Strong Shampoo 175ml,Hair Care,165,,Garnier hair care product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P121,Himalaya Anti-Hair Fall Shampoo 200ml,Hair Care,180,,Himalaya hair care product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P122,Biotique Bio Kelp Shampoo 190ml,Hair Care,175,,Biotique hair care product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P123,Indulekha Bringha Shampoo 200ml,Hair Care,285,,Indulekha hair care product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P124,Mamaearth Onion Shampoo 250ml,Hair Care,349,,Mamaearth hair care product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P125,Parachute Advansed Coconut Hair Oil 300ml,Hair Care,155,,Parachute hair care product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P126,Dabur Amla Hair Oil 180ml,Hair Care,115,,Dabur hair care product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P127,Bajaj Almond Drops Hair Oil 200ml,Hair Care,155,,Bajaj hair care product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P128,Indulekha Bringha Hair Oil 100ml,Hair Care,365,,Indulekha hair care product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P129,Navratna Cool Hair Oil 200ml,Hair Care,145,,Navratna hair care product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P130,Kesh King Ayurvedic Hair Oil 100ml,Hair Care,185,,Kesh hair care product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P131,Livon Hair Serum 100ml,Hair Care,225,,Livon hair care product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P132,Streax Professional Vitariche Gloss Hair Serum 100ml,Hair Care,210,,Streax hair care product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P133,L'Oreal Extraordinary Oil Serum 100ml,Hair Care,499,,L'Oreal hair care product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P134,Dove Intense Repair Conditioner 180ml,Hair Care,225,,Dove hair care product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P135,Sunsilk Soft & Smooth Conditioner 180ml,Hair Care,145,,Sunsilk hair care product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P136,Tresemme Keratin Smooth Conditioner 190ml,Hair Care,245,,Tresemme hair care product. Pack size and variant are shown in the product name.,Out of Stock,FALSE
+P137,Pantene Silky Smooth Care Conditioner 180ml,Hair Care,205,,Pantene hair care product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P138,Clinic Plus Strong & Long Conditioner 175ml,Hair Care,115,,Clinic hair care product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P139,Set Wet Cool Hold Hair Gel 100g,Hair Care,110,,Set hair care product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P140,Gatsby Water Gloss Hair Gel 150g,Hair Care,145,,Gatsby hair care product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P141,Parachute Advansed Aloe Vera Enriched Coconut Hair Cream 100ml,Hair Care,95,,Parachute hair care product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P142,Brylcreem Hair Cream 75g,Hair Care,110,,Brylcreem hair care product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P143,Godrej Expert Rich Crème Hair Colour Natural Black,Hair Care,35,,Godrej hair care product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P144,L'Oreal Paris Casting Creme Gloss 1 Pack,Hair Care,699,,L'Oreal hair care product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P145,Pond's Bright Beauty Spot-less Glow Cream 50g,Skin Care,125,,Pond's skin care product. Pack size and variant are shown in the product name.,In Stock,TRUE
+P146,Olay Total Effects 7-in-1 Day Cream 50g,Skin Care,699,,Olay skin care product. Pack size and variant are shown in the product name.,In Stock,TRUE
+P147,Lakme Absolute Perfect Radiance Skin Brightening Day Creme 50g,Skin Care,399,,Lakme skin care product. Pack size and variant are shown in the product name.,In Stock,TRUE
+P148,Lakme Sun Expert SPF 50 PA+++ 50g,Skin Care,399,,Lakme skin care product. Pack size and variant are shown in the product name.,In Stock,TRUE
+P149,Neutrogena Ultra Sheer Dry Touch Sunscreen SPF 50 30ml,Skin Care,299,,Neutrogena skin care product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P150,Lotus Herbals Safe Sun UV Screen Matte Gel SPF 50 50g,Skin Care,395,,Lotus skin care product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P151,Nivea Sun Protect & Moisture SPF 50 75ml,Skin Care,399,,Nivea skin care product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P152,Mamaearth Ultra Light Indian Sunscreen SPF 50 80ml,Skin Care,499,,Mamaearth skin care product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P153,Himalaya Nourishing Skin Cream 100ml,Skin Care,145,,Himalaya skin care product. Pack size and variant are shown in the product name.,Out of Stock,FALSE
+P154,Himalaya Aloe Vera Face Gel 100ml,Skin Care,125,,Himalaya skin care product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P155,Aroma Magic Juniper Berry Oil-Free Moisturizer 100ml,Skin Care,275,,Aroma skin care product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P156,Biotique Bio Morning Nectar Flawless Skin Lotion 120ml,Skin Care,230,,Biotique skin care product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P157,Cetaphil Moisturising Cream 80g,Skin Care,399,,Cetaphil skin care product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P158,Simple Hydrating Light Moisturiser 125ml,Skin Care,425,,Simple skin care product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P159,Vaseline Original Pure Petroleum Jelly 100ml,Skin Care,95,,Vaseline skin care product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P160,Boroplus Antiseptic Cream 40ml,Skin Care,75,,Boroplus skin care product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P161,BoroPlus Healthy Skin Advanced Moisturising Lotion 100ml,Skin Care,110,,BoroPlus skin care product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P162,Vicco Turmeric WSO Cream 30g,Skin Care,95,,Vicco skin care product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P163,Nivea Men Creme 75ml,Skin Care,165,,Nivea skin care product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P164,Garnier Men PowerWhite Moisturiser 50g,Skin Care,225,,Garnier skin care product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P165,Olay Natural White Day Cream 50g,Skin Care,499,,Olay skin care product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P166,The Face Shop Rice Water Bright Foaming Cleanser 150ml,Skin Care,699,,The skin care product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P167,The Derma Co 1% Hyaluronic Sunscreen Aqua Gel 50g,Skin Care,499,,The skin care product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P168,Aqualogica Glow+ Dewy Sunscreen SPF 50 50g,Skin Care,399,,Aqualogica skin care product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P169,Plum Green Tea Oil-Free Moisturizer 50ml,Skin Care,470,,Plum skin care product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P170,Mamaearth Vitamin C Face Serum 30ml,Skin Care,599,,Mamaearth skin care product. Pack size and variant are shown in the product name.,Out of Stock,FALSE
+P171,Minimalist 10% Niacinamide Face Serum 30ml,Skin Care,599,,Minimalist skin care product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P172,Good Vibes Rose Glow Face Serum 10ml,Skin Care,225,,Good skin care product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P173,Garnier Micellar Cleansing Water 125ml,Skin Care,225,,Garnier skin care product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P174,Simple Kind to Skin Micellar Water 200ml,Skin Care,425,,Simple skin care product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P175,Himalaya Purifying Neem Face Pack 100g,Skin Care,145,,Himalaya skin care product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P176,Everyuth Naturals Walnut Scrub  tan removal 100g,Skin Care,145,,Everyuth skin care product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P177,Clean & Clear Morning Energy Face Wash 100ml,Skin Care,155,,Clean skin care product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P178,Nivea Men Oil Control Face Wash 100g,Skin Care,210,,Nivea skin care product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P179,Mamaearth Tea Tree Face Wash 100ml,Skin Care,249,,Mamaearth skin care product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P180,Garnier Bright Complete Vitamin C Face Wash 100g,Skin Care,190,,Garnier skin care product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P181,Surf Excel Easy Wash Detergent Powder 1kg,Home Cleaning,125,,Surf home cleaning product. Pack size and variant are shown in the product name.,In Stock,TRUE
+P182,Surf Excel Matic Front Load Detergent Powder 1kg,Home Cleaning,235,,Surf home cleaning product. Pack size and variant are shown in the product name.,In Stock,TRUE
+P183,Surf Excel Matic Top Load Detergent Powder 1kg,Home Cleaning,225,,Surf home cleaning product. Pack size and variant are shown in the product name.,In Stock,TRUE
+P184,Ariel Matic Front Load Detergent Powder 1kg,Home Cleaning,255,,Ariel home cleaning product. Pack size and variant are shown in the product name.,In Stock,TRUE
+P185,Ariel Complete Detergent Powder 1kg,Home Cleaning,190,,Ariel home cleaning product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P186,Tide Plus Extra Power Detergent Powder 1kg,Home Cleaning,125,,Tide home cleaning product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P187,Rin Detergent Powder 1kg,Home Cleaning,95,,Rin home cleaning product. Pack size and variant are shown in the product name.,Out of Stock,FALSE
+P188,Wheel Green Lemon & Jasmine Detergent Powder 1kg,Home Cleaning,75,,Wheel home cleaning product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P189,Ghadi Detergent Powder 1kg,Home Cleaning,75,,Ghadi home cleaning product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P190,Nirma Detergent Powder 1kg,Home Cleaning,70,,Nirma home cleaning product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P191,Vim Dishwash Bar 300g,Home Cleaning,35,,Vim home cleaning product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P192,Vim Lemon Dishwash Gel 500ml,Home Cleaning,115,,Vim home cleaning product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P193,Pril Lime Dishwash Liquid 425ml,Home Cleaning,105,,Pril home cleaning product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P194,Exo Anti-Bacterial Round Dishwash Bar 500g,Home Cleaning,55,,Exo home cleaning product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P195,Scotch-Brite Scrub Pad Pack of 3,Home Cleaning,45,,Scotch-Brite home cleaning product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P196,Scrubz Stainless Steel Scrubber Pack of 2,Home Cleaning,35,,Scrubz home cleaning product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P197,Harpic Power Plus Original Toilet Cleaner 500ml,Home Cleaning,105,,Harpic home cleaning product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P198,Harpic Bathroom Cleaner 500ml,Home Cleaning,115,,Harpic home cleaning product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P199,Domex Fresh Guard Toilet Cleaner 500ml,Home Cleaning,95,,Domex home cleaning product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P200,Lizol Disinfectant Floor Cleaner Citrus 500ml,Home Cleaning,105,,Lizol home cleaning product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P201,Lizol Disinfectant Floor Cleaner Lavender 1L,Home Cleaning,195,,Lizol home cleaning product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P202,Phenyl Black Disinfectant 1L,Home Cleaning,85,,Phenyl home cleaning product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P203,Colin Glass Cleaner 500ml,Home Cleaning,115,,Colin home cleaning product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P204,Mr Muscle Kitchen Cleaner 500ml,Home Cleaning,165,,Mr home cleaning product. Pack size and variant are shown in the product name.,Out of Stock,FALSE
+P205,Cif Cream Cleaner 500ml,Home Cleaning,225,,Cif home cleaning product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P206,Dettol Disinfectant Liquid 500ml,Home Cleaning,185,,Dettol home cleaning product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P207,Savlon Surface Disinfectant Spray 170g,Home Cleaning,199,,Savlon home cleaning product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P208,Presto! Disinfectant Surface Cleaner 500ml,Home Cleaning,125,,Presto! home cleaning product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P209,Goodknight Power Activ+ Refill 45ml,Home Cleaning,85,,Goodknight home cleaning product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P210,All Out Ultra Mosquito Repellent Refill 45ml,Home Cleaning,85,,All home cleaning product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P211,Mortein Smart+ Mosquito Repellent Refill 45ml,Home Cleaning,85,,Mortein home cleaning product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P212,Odonil Room Freshener Blocks Pack of 2,Home Cleaning,95,,Odonil home cleaning product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P213,Ambi Pur Air Effects Lavender Bouquet 275g,Home Cleaning,225,,Ambi home cleaning product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P214,Godrej aer Pocket Bathroom Freshener 10g,Home Cleaning,55,,Godrej home cleaning product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P215,Ezee Liquid Detergent 500ml,Home Cleaning,145,,Ezee home cleaning product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P216,Comfort After Wash Fabric Conditioner 860ml,Home Cleaning,235,,Comfort home cleaning product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P217,Tata Salt Iodized 1kg,Grocery,28,,Tata grocery product. Pack size and variant are shown in the product name.,In Stock,TRUE
+P218,Aashirvaad Shudh Chakki Atta 5kg,Grocery,255,,Aashirvaad grocery product. Pack size and variant are shown in the product name.,In Stock,TRUE
+P219,Fortune Chakki Fresh Atta 5kg,Grocery,245,,Fortune grocery product. Pack size and variant are shown in the product name.,In Stock,TRUE
+P220,Pillsbury Chakki Fresh Atta 5kg,Grocery,265,,Pillsbury grocery product. Pack size and variant are shown in the product name.,In Stock,TRUE
+P221,India Gate Basmati Rice Classic 1kg,Grocery,185,,India grocery product. Pack size and variant are shown in the product name.,Out of Stock,FALSE
+P222,Daawat Rozana Gold Basmati Rice 1kg,Grocery,115,,Daawat grocery product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P223,Fortune Everyday Basmati Rice 1kg,Grocery,95,,Fortune grocery product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P224,Tata Sampann Unpolished Toor Dal 1kg,Grocery,175,,Tata grocery product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P225,Tata Sampann Moong Dal 1kg,Grocery,155,,Tata grocery product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P226,Tata Sampann Chana Dal 1kg,Grocery,105,,Tata grocery product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P227,Fortune Toor Dal 1kg,Grocery,165,,Fortune grocery product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P228,Rajdhani Kabuli Chana 1kg,Grocery,145,,Rajdhani grocery product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P229,MTR Rava Idli Mix 500g,Grocery,105,,MTR grocery product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P230,Suhana Pav Bhaji Masala 50g,Grocery,55,,Suhana grocery product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P231,Everest Garam Masala 100g,Grocery,95,,Everest grocery product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P232,MDH Deggi Mirch 100g,Grocery,105,,MDH grocery product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P233,Catch Sprinklers Table Salt 200g,Grocery,45,,Catch grocery product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P234,Everest Turmeric Powder 100g,Grocery,45,,Everest grocery product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P235,Everest Coriander Powder 100g,Grocery,55,,Everest grocery product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P236,MDH Kitchen King Masala 100g,Grocery,95,,MDH grocery product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P237,Fortune Sunflower Oil 1L,Grocery,145,,Fortune grocery product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P238,Fortune Soyabean Oil 1L,Grocery,135,,Fortune grocery product. Pack size and variant are shown in the product name.,Out of Stock,FALSE
+P239,Saffola Gold Refined Oil 1L,Grocery,175,,Saffola grocery product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P240,Dhara Kachi Ghani Mustard Oil 1L,Grocery,175,,Dhara grocery product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P241,Amul Pure Ghee 500ml,Grocery,335,,Amul grocery product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P242,Mother Dairy Cow Ghee 500ml,Grocery,325,,Mother grocery product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P243,Amul Taaza Toned Milk 1L,Grocery,68,,Amul grocery product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P244,Amul Butter 100g,Grocery,58,,Amul grocery product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P245,Amul Cheese Slices 200g,Grocery,145,,Amul grocery product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P246,Mother Dairy Paneer 200g,Grocery,95,,Mother grocery product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P247,Tata Tea Premium 500g,Grocery,265,,Tata grocery product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P248,Red Label Natural Care Tea 250g,Grocery,155,,Red grocery product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P249,Bru Instant Coffee 100g,Grocery,285,,Bru grocery product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P250,Nescafe Classic Coffee 100g,Grocery,375,,Nescafe grocery product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P251,Madhur Sugar 1kg,Grocery,55,,Madhur grocery product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P252,Patanjali Honey 500g,Grocery,175,,Patanjali grocery product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P253,Parle-G Original Glucose Biscuits 800g,Snacks & Food,90,,Parle-G snacks & food product. Pack size and variant are shown in the product name.,In Stock,TRUE
+P254,Britannia Good Day Butter Cookies 200g,Snacks & Food,40,,Britannia snacks & food product. Pack size and variant are shown in the product name.,In Stock,TRUE
+P255,Britannia Marie Gold Biscuits 250g,Snacks & Food,35,,Britannia snacks & food product. Pack size and variant are shown in the product name.,Out of Stock,TRUE
+P256,Sunfeast Dark Fantasy Choco Fills 300g,Snacks & Food,110,,Sunfeast snacks & food product. Pack size and variant are shown in the product name.,In Stock,TRUE
+P257,Sunfeast Mom's Magic Rich Cashew 200g,Snacks & Food,40,,Sunfeast snacks & food product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P258,Oreo Original Chocolate Cream Biscuits 120g,Snacks & Food,30,,Oreo snacks & food product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P259,Cadbury Bournvita Biscuits 120g,Snacks & Food,35,,Cadbury snacks & food product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P260,McVitie's Digestive Biscuits 250g,Snacks & Food,65,,McVitie's snacks & food product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P261,Haldiram's Aloo Bhujia 200g,Snacks & Food,55,,Haldiram's snacks & food product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P262,Haldiram's Moong Dal 200g,Snacks & Food,55,,Haldiram's snacks & food product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P263,Bikaji Bikaneri Bhujia 200g,Snacks & Food,55,,Bikaji snacks & food product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P264,Balaji Wafers Masala Masti 150g,Snacks & Food,35,,Balaji snacks & food product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P265,Lay's Classic Salted Potato Chips 90g,Snacks & Food,30,,Lay's snacks & food product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P266,Kurkure Masala Munch 90g,Snacks & Food,20,,Kurkure snacks & food product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P267,Pringles Original Potato Crisps 107g,Snacks & Food,99,,Pringles snacks & food product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P268,Too Yumm! Multigrain Chips Sri Lankan Sweet Chilli 60g,Snacks & Food,30,,Too snacks & food product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P269,Maggi 2-Minute Masala Noodles Pack of 4,Snacks & Food,56,,Maggi snacks & food product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P270,Sunfeast Yippee Magic Masala Noodles 4 Pack,Snacks & Food,60,,Sunfeast snacks & food product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P271,Top Ramen Curry Noodles 4 Pack,Snacks & Food,60,,Top snacks & food product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P272,Knorr Soupy Noodles Mast Masala 70g,Snacks & Food,30,,Knorr snacks & food product. Pack size and variant are shown in the product name.,Out of Stock,FALSE
+P273,MTR Ready to Eat Paneer Butter Masala 300g,Snacks & Food,125,,MTR snacks & food product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P274,Haldiram's Ready to Eat Dal Makhani 300g,Snacks & Food,110,,Haldiram's snacks & food product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P275,ITC Kitchens of India Dal Bukhara 285g,Snacks & Food,145,,ITC snacks & food product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P276,Gits Gulab Jamun Dessert Mix 100g,Snacks & Food,85,,Gits snacks & food product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P277,MTR Gulab Jamun Mix 200g,Snacks & Food,110,,MTR snacks & food product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P278,Kissan Mixed Fruit Jam 500g,Snacks & Food,145,,Kissan snacks & food product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P279,Mala's Mixed Fruit Jam 500g,Snacks & Food,155,,Mala's snacks & food product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P280,Kissan Fresh Tomato Ketchup 500g,Snacks & Food,115,,Kissan snacks & food product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P281,Maggi Hot & Sweet Tomato Chilli Sauce 500g,Snacks & Food,125,,Maggi snacks & food product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P282,FunFoods Veg Mayonnaise 250g,Snacks & Food,105,,FunFoods snacks & food product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P283,Veeba Burger Mayonnaise 250g,Snacks & Food,125,,Veeba snacks & food product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P284,Ching's Secret Schezwan Chutney 250g,Snacks & Food,105,,Ching's snacks & food product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P285,Paper Boat Aamras 200ml,Snacks & Food,35,,Paper snacks & food product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P286,Haldiram's Soan Papdi 250g,Snacks & Food,115,,Haldiram's snacks & food product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P287,Bikaji Rasgulla 1kg Tin,Snacks & Food,195,,Bikaji snacks & food product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P288,Amul Masti Dahi 400g,Snacks & Food,40,,Amul snacks & food product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P289,Coca-Cola Original Taste 750ml,Beverages,45,,Coca-Cola beverages product. Pack size and variant are shown in the product name.,Out of Stock,TRUE
+P290,Thums Up Soft Drink 750ml,Beverages,45,,Thums beverages product. Pack size and variant are shown in the product name.,In Stock,TRUE
+P291,Sprite Lemon-Lime Soft Drink 750ml,Beverages,45,,Sprite beverages product. Pack size and variant are shown in the product name.,In Stock,TRUE
+P292,Fanta Orange Soft Drink 750ml,Beverages,45,,Fanta beverages product. Pack size and variant are shown in the product name.,In Stock,TRUE
+P293,Pepsi Black 600ml,Beverages,40,,Pepsi beverages product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P294,Mountain Dew 750ml,Beverages,45,,Mountain beverages product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P295,Limca Lemon & Lime 750ml,Beverages,45,,Limca beverages product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P296,7UP Nimbooz 350ml,Beverages,25,,7UP beverages product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P297,Real Fruit Power Orange Juice 1L,Beverages,115,,Real beverages product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P298,Real Fruit Power Mango Juice 1L,Beverages,115,,Real beverages product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P299,Tropicana Mixed Fruit Delight 1L,Beverages,125,,Tropicana beverages product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P300,B Natural Mixed Fruit Juice 1L,Beverages,110,,B beverages product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P301,Paper Boat Swing Guava 1L,Beverages,110,,Paper beverages product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P302,Minute Maid Pulpy Orange 400ml,Beverages,35,,Minute beverages product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P303,Amul Kool Kesar 180ml,Beverages,25,,Amul beverages product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P304,Amul Kool Cafe 180ml,Beverages,25,,Amul beverages product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P305,Mother Dairy Lassi 200ml,Beverages,20,,Mother beverages product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P306,Epigamia Plain Greek Yogurt 90g,Beverages,45,,Epigamia beverages product. Pack size and variant are shown in the product name.,Out of Stock,FALSE
+P307,Red Bull Energy Drink 250ml,Beverages,125,,Red beverages product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P308,Sting Energy Drink 250ml,Beverages,20,,Sting beverages product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P309,Monster Energy Green 350ml,Beverages,110,,Monster beverages product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P310,Glucon-D Orange Instant Energy 450g,Beverages,165,,Glucon-D beverages product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P311,Electral ORS Ready-to-Drink 200ml,Beverages,35,,Electral beverages product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P312,Tang Orange Instant Drink Mix 500g,Beverages,220,,Tang beverages product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P313,Rasna Orange Instant Drink Mix 500g,Beverages,145,,Rasna beverages product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P314,Hamdard Rooh Afza 750ml,Beverages,165,,Hamdard beverages product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P315,Nescafe Classic Instant Coffee 50g,Beverages,195,,Nescafe beverages product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P316,Bru Gold Instant Coffee 50g,Beverages,225,,Bru beverages product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P317,Tata Tea Gold 250g,Beverages,155,,Tata beverages product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P318,Taj Mahal Tea 250g,Beverages,175,,Taj beverages product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P319,Tetley Green Tea Original 25 Bags,Beverages,165,,Tetley beverages product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P320,Organic India Tulsi Green Tea 25 Bags,Beverages,185,,Organic beverages product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P321,Horlicks Classic Malt 500g,Beverages,245,,Horlicks beverages product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P322,Complan Royale Chocolate 500g,Beverages,285,,Complan beverages product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P323,Bournvita Pro-Health 500g,Beverages,245,,Bournvita beverages product. Pack size and variant are shown in the product name.,Out of Stock,FALSE
+P324,Ensure Diabetes Care Vanilla 400g,Beverages,699,,Ensure beverages product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P325,Cello Puro Steel Water Bottle 1L,Household Essentials,299,,Cello household essentials product. Pack size and variant are shown in the product name.,In Stock,TRUE
+P326,Milton Thermosteel Flask 500ml,Household Essentials,699,,Milton household essentials product. Pack size and variant are shown in the product name.,In Stock,TRUE
+P327,Tupperware Aquasafe Bottle 1L,Household Essentials,299,,Tupperware household essentials product. Pack size and variant are shown in the product name.,In Stock,TRUE
+P328,Pigeon Stainless Steel Lunch Box,Household Essentials,399,,Pigeon household essentials product. Pack size and variant are shown in the product name.,In Stock,TRUE
+P329,Signoraware Plastic Food Container Set,Household Essentials,299,,Signoraware household essentials product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P330,Tupperware Modular Mate Container 1L,Household Essentials,399,,Tupperware household essentials product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P331,Prestige Omega Deluxe Fry Pan 24cm,Household Essentials,1295,,Prestige household essentials product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P332,Pigeon Non-Stick Tawa 28cm,Household Essentials,499,,Pigeon household essentials product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P333,Hawkins Futura Pressure Cooker 3L,Household Essentials,2495,,Hawkins household essentials product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P334,Prestige Popular Pressure Cooker 3L,Household Essentials,1795,,Prestige household essentials product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P335,Scotch-Brite Kitchen Wipes Pack of 3,Household Essentials,99,,Scotch-Brite household essentials product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P336,Origami So Soft Facial Tissues 2 Ply,Household Essentials,65,,Origami household essentials product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P337,Origami Toilet Tissue Roll Pack of 4,Household Essentials,120,,Origami household essentials product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P338,Kleenex Everyday Facial Tissue Box,Household Essentials,110,,Kleenex household essentials product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P339,Sofy Antibacterial Sanitary Pads XL Pack,Household Essentials,115,,Sofy household essentials product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P340,Whisper Ultra Clean Sanitary Pads XL Pack,Household Essentials,135,,Whisper household essentials product. Pack size and variant are shown in the product name.,Out of Stock,FALSE
+P341,Stayfree Secure Cottony Soft XL Pack,Household Essentials,115,,Stayfree household essentials product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P342,Pampers Active Baby Diapers Medium Pack,Household Essentials,499,,Pampers household essentials product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P343,Huggies Wonder Pants Large Pack,Household Essentials,599,,Huggies household essentials product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P344,Johnson's Baby Powder 200g,Household Essentials,145,,Johnson's household essentials product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P345,Johnson's Baby Shampoo 200ml,Household Essentials,175,,Johnson's household essentials product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P346,Himalaya Gentle Baby Soap Pack of 4,Household Essentials,145,,Himalaya household essentials product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P347,Pigeon Baby Wet Wipes 80 Count,Household Essentials,175,,Pigeon household essentials product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P348,Mee Mee Baby Feeding Bottle 250ml,Household Essentials,199,,Mee household essentials product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P349,Duracell AA Alkaline Batteries Pack of 2,Household Essentials,95,,Duracell household essentials product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P350,Eveready Ultima AA Batteries Pack of 4,Household Essentials,110,,Eveready household essentials product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P351,Philips LED Bulb 9W,Household Essentials,95,,Philips household essentials product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P352,Wipro Garnet LED Bulb 12W,Household Essentials,125,,Wipro household essentials product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P353,Fevicol MR White Adhesive 100g,Household Essentials,55,,Fevicol household essentials product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P354,Fevikwik Instant Adhesive 5g,Household Essentials,25,,Instant adhesive product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P355,Kangaro Stapler No.10,Household Essentials,75,,Kangaro household essentials product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P356,Classmate Pulse Long Notebook 172 Pages,Household Essentials,55,,Notebook for everyday writing and stationery use.,In Stock,FALSE
+P357,Santoor Kitchen Tissue Roll,Household Essentials,75,,Santoor household essentials product. Pack size and variant are shown in the product name.,Out of Stock,FALSE
+P358,Garbage Bags Medium Pack of 30,Household Essentials,95,,Garbage household essentials product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P359,Goodknight Fast Card Mosquito Repellent Pack,Household Essentials,35,,Goodknight household essentials product. Pack size and variant are shown in the product name.,In Stock,FALSE
+P360,Scotch-Brite Bathroom Scrub Brush,Household Essentials,85,,Scotch-Brite household essentials product. Pack size and variant are shown in the product name.,In Stock,FALSE
