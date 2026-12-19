@@ -25,7 +25,17 @@
     TAGLINE: 'Daily Essentials, Delivered Fast',
     BUSINESS_HOURS: 'Mon – Sun: 8:00 AM – 10:00 PM',
     DELIVERY_NOTE: 'Same-day local delivery on orders placed before 7:00 PM. Pay on delivery or via UPI upon confirmation.',
-    EMAIL: 'hello@smartshopmart.example'
+    EMAIL: 'hello@smartshopmart.example',
+
+    // Optional per-shop branding colors (6-digit hex codes)
+    THEME: {
+      BRAND_COLOR: '#0e6f4e',
+      BRAND_DARK_COLOR: '#094a34',
+      MINT_COLOR: '#ebf5f0'
+    },
+
+    // Optional per-shop cart storage key (keep unique when testing multiple shops on localhost)
+    CART_STORAGE_KEY: 'smartshop_cart_v1'
   };
 
   if (typeof module !== 'undefined' && module.exports) {

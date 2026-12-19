@@ -49,6 +49,16 @@ function runBuild() {
     throw new Error('Invalid WHATSAPP_NUMBER in config/store-config.js: ' + config.WHATSAPP_NUMBER);
   }
 
+  // Optional THEME hex validation
+  if (config.THEME && typeof config.THEME === 'object') {
+    ['BRAND_COLOR', 'BRAND_DARK_COLOR', 'MINT_COLOR'].forEach((key) => {
+      const val = config.THEME[key];
+      if (val && !/^#[0-9a-fA-F]{6}$/.test(String(val).trim())) {
+        throw new Error(`Invalid hex color for THEME.${key} in config/store-config.js: ${val}`);
+      }
+    });
+  }
+
   // Copy canonical config into publish/config/
   fs.mkdirSync(CONFIG_DEST_DIR, { recursive: true });
   fs.copyFileSync(CONFIG_SRC, CONFIG_DEST);

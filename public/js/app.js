@@ -23,7 +23,9 @@
     activeDetailProduct: null
   };
 
-  var cart = CartModule.createCartManager();
+  var cart = CartModule.createCartManager({
+    storageKey: CONFIG.CART_STORAGE_KEY || CartModule.STORAGE_KEY
+  });
   var searchDebounceTimer = null;
   var detailModalInstance = null;
   var toastInstance = null;
@@ -67,8 +69,30 @@
   /* ------------------------------------------------------------------------
      Centralized Store Configuration Binding
   ------------------------------------------------------------------------ */
+  function isValidHexColor(value) {
+    return typeof value === 'string' && /^#[0-9a-fA-F]{6}$/.test(value.trim());
+  }
+
+  function applyThemeColors() {
+    var theme = CONFIG.THEME;
+    if (!theme || typeof theme !== 'object') return;
+    var rootStyle = document.documentElement.style;
+    if (isValidHexColor(theme.BRAND_COLOR)) {
+      rootStyle.setProperty('--brand', theme.BRAND_COLOR.trim());
+      var themeMeta = document.querySelector('meta[name="theme-color"]');
+      if (themeMeta) themeMeta.setAttribute('content', theme.BRAND_COLOR.trim());
+    }
+    if (isValidHexColor(theme.BRAND_DARK_COLOR)) {
+      rootStyle.setProperty('--brand-dark', theme.BRAND_DARK_COLOR.trim());
+    }
+    if (isValidHexColor(theme.MINT_COLOR)) {
+      rootStyle.setProperty('--mint', theme.MINT_COLOR.trim());
+    }
+  }
+
   function applyStoreConfig() {
-    var shopName = CONFIG.SHOP_NAME || 'SmartShop';
+    applyThemeColors();
+    var shopName = CONFIG.SHOP_NAME || 'Store';
     document.title = shopName + (CONFIG.TAGLINE ? ' — ' + CONFIG.TAGLINE : '');
 
     var metaDesc = document.querySelector('meta[name="description"]');
@@ -924,10 +948,14 @@
       });
     }
 
-    // Promo banner category jump buttons
+    // Promo banner category jump buttons (gracefully fall back to 'all' if a custom shop lacks that category)
     document.querySelectorAll('[data-jump-category]').forEach(function (btn) {
       btn.addEventListener('click', function () {
-        selectCategoryAndScroll(btn.getAttribute('data-jump-category'), true);
+        var targetCat = btn.getAttribute('data-jump-category');
+        var exists = state.categories.some(function (c) {
+          return c.name.toLowerCase() === String(targetCat || '').toLowerCase();
+        });
+        selectCategoryAndScroll(exists ? targetCat : 'all', true);
       });
     });
 
