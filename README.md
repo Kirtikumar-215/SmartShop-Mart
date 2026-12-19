@@ -1,234 +1,223 @@
-# SmartShop E-Commerce Website
+# SmartShop — Reusable Multi-Category E-Commerce Template (`v1.0.0`)
 
-A mobile-first, multi-category retail shopping website built with **HTML5, CSS3, Vanilla JavaScript, and Bootstrap 5**. All products are managed through a single CSV file, all shop details live in a single config file, and customer orders open cleanly in **WhatsApp Click-to-Chat** — with no backend, no database, no login, and no payment gateway.
+A mobile-first, frontend-only, CSV-driven e-commerce storefront template with **WhatsApp Click-to-Chat** ordering, designed for independent local retail shops and **Netlify** static hosting.
 
-> **Important Before Going Live:** All 47 products and INR prices in `public/data/products.csv` are realistic **sample data**. Replace them with your actual store inventory, photos, and live prices before launching to customers. Also update `config/store-config.js` with your real shop name, owner name, address, phone, and WhatsApp number.
+> **Release Readiness Note (`v1.0.0` Template):**  
+> This repository is **technically complete and verified as a reusable template**, with **sample store details and 47 sample Indian retail products**. It is **not** ready for live public deployment until a real shop replaces the placeholder configuration in `config/store-config.js`, replaces `public/data/products.csv` with real inventory and prices, and verifies real-device WhatsApp ordering.
 
 ---
 
-## Project Structure
+## 1. Project Overview
+
+SmartShop enables local retail shops to offer fast, clean, mobile-friendly product browsing and itemized WhatsApp ordering **without** a backend, database, user accounts, or online payment gateway.
+
+Each shop runs as its **own separate deployment** with its own config, CSV catalog, WhatsApp number, and brand colors. It is **not** a multi-vendor marketplace.
+
+### Project Structure
 
 ```text
 SmartShop/
-├── public/
-│   ├── index.html                  # Main storefront page
-│   ├── css/
-│   │   └── style.css               # Mobile-first custom styles
-│   ├── js/
-│   │   ├── products.js             # Safe CSV parser, validation, filtering & sorting
-│   │   ├── cart.js                 # localStorage cart synced to latest CSV prices
-│   │   ├── whatsapp.js             # WhatsApp Click-to-Chat message & URL builder
-│   │   ├── checkout.js             # Form validation & confirmation flow
-│   │   └── app.js                  # UI rendering & event controller
-│   ├── data/
-│   │   └── products.csv            # SINGLE SOURCE OF TRUTH for all products
-│   └── images/
-│       ├── logo.svg                # Store logo
-│       ├── placeholder-product.svg # Automatic fallback for missing images
-│       ├── hero-essentials.jpg     # Homepage hero banner
-│       ├── promo-cleaning.jpg      # Home cleaning promotional banner
-│       ├── promo-snacks.jpg        # Snacks & tea promotional banner
-│       └── products/               # Local product packshot images
 ├── config/
-│   └── store-config.js             # SINGLE SOURCE OF TRUTH for shop details
+│   └── store-config.js             # Single source of truth for shop details & theme
+├── public/
+│   ├── index.html                  # Main storefront page (Bootstrap 5 + OG/Twitter meta)
+│   ├── 404.html                    # Standalone accessible 404 page
+│   ├── robots.txt                  # Search engine crawl directives
+│   ├── css/style.css               # Mobile-first custom styles & WCAG AA palette
+│   ├── js/
+│   │   ├── products.js             # RFC 4180 CSV parser, validation, filter & sort
+│   │   ├── cart.js                 # localStorage cart synced to live CSV prices
+│   │   ├── whatsapp.js             # WhatsApp message & wa.me URL generator
+│   │   ├── checkout.js             # Customer form validation & confirmation flow
+│   │   └── app.js                  # Safe DOM renderer, theming & event controller
+│   ├── data/products.csv           # Single source of truth for products (sample data)
+│   └── images/
+│       ├── logo.svg                # Sample store logo & favicon
+│       ├── placeholder-product.svg # Automatic fallback for missing images
+│       ├── hero-essentials.jpg     # Optimized 16:9 hero banner (59.2 KB)
+│       ├── promo-cleaning.jpg      # Optimized 16:9 promo banner (52.7 KB)
+│       ├── promo-snacks.jpg        # Optimized 16:9 promo banner (85.3 KB)
+│       └── products/               # 47 starter SVG packshots (replace with real photos)
+├── templates/
+│   └── products-template.csv       # Blank CSV blueprint (not published on Netlify)
 ├── scripts/
-│   ├── build.js                    # Validates config & CSV, syncs config to public/config/
+│   ├── build.js                    # Validates config/CSV/theme & syncs public/config/
 │   ├── serve.js                    # Zero-dependency local dev server
-│   └── generate-product-svgs.js    # Optional starter SVG generator for sample products
+│   └── generate-product-svgs.js    # Utility used to generate starter sample SVGs
 ├── tests/
-│   ├── unit.test.js                # Node unit tests (CSV, cart, XSS URL, WhatsApp)
-│   └── test_e2e.py                 # Playwright end-to-end tests across viewports
-├── netlify.toml                    # Netlify static hosting & cache headers
+│   ├── unit.test.js                # 12 Node unit tests (zero external deps)
+│   └── test_e2e.py                 # 12 Playwright Chromium E2E tests
+├── netlify.toml                    # Build, publish, CSP & cache header config
 ├── package.json
 └── README.md
 ```
 
 ---
 
-## 1. How to Run the Website Locally
+## 2. Features
 
-Because browsers block loading `products.csv` via `fetch()` on `file://` URLs, run the built-in local server:
-
-```bash
-cd D:\Downloads\SmartShop
-npm start
-```
-
-Then open **http://127.0.0.1:4173** in your browser.
-
-- Changes to `public/data/products.csv` appear immediately when you refresh the page.
-- Changes to `config/store-config.js` appear immediately when you refresh the page (the dev server serves `/config/store-config.js` directly from `config/store-config.js`).
-
-> Alternatively, if you use Python: run `npm run build` first, then `python -m http.server 4173 --directory public`.
+- **Dynamic CSV Catalog:** Loads all products, categories, counts, prices, Featured highlights, and Trending picks directly from `public/data/products.csv`.
+- **Search, Filters & Sorting:** Multi-token search, category tiles & filter pills, Featured Only & In Stock toggles, price/name sorting, active filter chips, and empty search state.
+- **Product Details Modal:** Full description, availability badge, quantity stepper, and direct add-to-cart.
+- **Persistent Cart:** `localStorage` stores only `{ id, quantity }` and always recalculates subtotals and grand total from the latest CSV prices using integer-paise math. Out-of-stock/removed items are flagged and excluded from totals.
+- **WhatsApp Click-to-Chat Ordering:** Validates customer name, 10-digit Indian mobile number (`+91` / spaces / `0` supported), delivery address, and optional notes. Opens `https://wa.me/<WHATSAPP_NUMBER>?text=<ENCODED_MESSAGE>` with the full itemized order — **never** clears the cart automatically until the customer explicitly confirms.
+- **Mobile-First & Accessible:** Zero horizontal overflow across `320px`–`1440px`, sticky mobile cart bar, WCAG AA color contrast, `:focus-visible` outlines, `prefers-reduced-motion`, and 36px+ touch targets.
+- **Security Hardening:** Safe DOM rendering (`createElement` / `textContent`, zero `innerHTML` with dynamic data), URL sanitization, RFC 4180 CSV validation, SRI hashes on all CDN assets, CSP & security headers in `netlify.toml`, and malformed-URL handling in `scripts/serve.js`.
+- **SEO & Social Sharing:** `robots.txt`, standalone `404.html`, favicon, dynamic `<meta name="description">`, and Open Graph / Twitter Card metadata.
 
 ---
 
-## 2. How to Add a New Product
+## 3. Requirements
 
-Open `public/data/products.csv` in Excel, Google Sheets, LibreOffice Calc, or Notepad/VS Code, and add a new row at the bottom using these columns:
+- **Runtime for hosting:** Any static host (configured for **Netlify**). No server, database, or runtime dependencies.
+- **Local development & build:** [Node.js](https://nodejs.org/) `>= 18.0.0` (tested on `v26.12.1`).
+- **End-to-end tests (optional):** Python `3.x` with `playwright` installed (tested on Python `3.14.5`, headless Chromium).
+- **No `npm install` packages required** — the project uses zero npm dependencies.
+
+---
+
+## 4. Installation
+
+Clone or copy the template folder:
+
+```bash
+cd D:\Downloads\SmartShop
+node -v   # confirm Node.js >= 18
+```
+
+No package installation is needed.
+
+---
+
+## 5. Local Development
+
+Start the built-in zero-dependency dev server (required because browsers block `fetch('data/products.csv')` over `file://`):
+
+```bash
+npm start
+```
+
+Open **http://127.0.0.1:4173**.
+
+- Edits to `public/data/products.csv` reflect immediately on refresh.
+- Edits to `config/store-config.js` reflect immediately on refresh (mapped directly by `scripts/serve.js`).
+
+> Alternative with Python: run `npm run build` first, then `python -m http.server 4173 --directory public`.
+
+---
+
+## 6. Store Configuration
+
+Edit **only** `config/store-config.js` (never edit the generated `public/config/store-config.js`).
+
+Configurable fields:
+- `SHOP_NAME`, `OWNER_NAME`, `SHOP_ADDRESS`, `SHOP_PHONE`, `WHATSAPP_NUMBER`
+- `SHOP_LOGO`, `SHOP_DESCRIPTION`, `TAGLINE`, `BUSINESS_HOURS`, `DELIVERY_NOTE`, `EMAIL` (optional; currently unused in UI)
+- `CURRENCY` (`'INR'`), `CURRENCY_LOCALE` (`'en-IN'`)
+- `THEME`: `{ BRAND_COLOR, BRAND_DARK_COLOR, MINT_COLOR }` (6-digit hex codes, validated at build and runtime)
+- `CART_STORAGE_KEY`: per-shop `localStorage` key (default `'smartshop_cart_v1'`)
+
+See [OWNER_SETUP_GUIDE.md](OWNER_SETUP_GUIDE.md) for exact field-by-field instructions.
+
+---
+
+## 7. CSV Product Management
+
+Manage all products in `public/data/products.csv` with these 8 columns:
 
 ```csv
 id,name,category,price,image,description,availability,featured
 ```
 
-Example:
+- Start a new shop catalog from `templates/products-template.csv`.
+- Adding a new category name automatically generates its tile, filter pill, count, and footer shortcut — no code edits required.
+- Wrap fields containing commas in double quotes (`"..."`) and save as **UTF-8 CSV**.
+- Run `npm run build` after edits to validate every row.
 
-```csv
-P048,"Tata Tea Premium 1kg",Beverages,540,images/products/tata-tea-premium.jpg,"Rich Assam tea blend for strong morning chai.",In Stock,true
-```
-
-Tips:
-- Every `id` must be unique (e.g., `P048`, `P049`).
-- Wrap any text containing a **comma** inside double quotes (`"..."`), such as `"Whisper Ultra Clean Pads (XL, Pack of 15)"`.
-- `price` must be a plain number in INR (e.g., `120` or `99.50` — no need to type `₹`).
-- `availability`: use `In Stock` or `Out of Stock`.
-- `featured`: use `true` to highlight the product in the Featured Products section, or `false`.
-- Save the file and reload the browser. No HTML or JavaScript changes are needed.
+See [PRODUCT_DATA_GUIDE.md](PRODUCT_DATA_GUIDE.md) for complete rules and examples.
 
 ---
 
-## 3. How to Edit Product Prices
+## 8. Product Image Management
 
-1. Open `public/data/products.csv`.
-2. Find the product row (by `id` or `name`).
-3. Change the number in the `price` column.
-4. Save the file.
+- Store local images under `public/images/products/` using lowercase kebab-case naming (e.g., `images/products/<brand-product-size>.jpg`).
+- Recommended specs: square **1:1**, `600×600 px`, `.jpg`/`.webp`, under **150 KB** each.
+- Missing or broken paths fall back automatically to `public/images/placeholder-product.svg`.
+- Homepage banners in `public/images/` are optimized 16:9 progressive JPEGs (`hero-essentials.jpg`: 59.2 KB, `promo-cleaning.jpg`: 52.7 KB, `promo-snacks.jpg`: 85.3 KB).
 
-After reloading the website:
-- The product card, featured section, trending section, search results, and product details modal automatically show the new price.
-- Any customer who already has that product in their shopping cart automatically gets recalculated totals using the **new CSV price** (cart only stores product IDs and quantities).
+See [ASSET_AUDIT.md](ASSET_AUDIT.md) for full asset inventory and replacement guidance.
 
 ---
 
-## 4. How to Create a New Category
+## 9. WhatsApp Setup
 
-You do **not** need to edit any code to create a new category.
-
-1. Open `public/data/products.csv`.
-2. Type the new category name in the `category` column (for example, `Baby Care` or `Dairy & Eggs`).
-3. Save and reload.
-
-SmartShop automatically creates:
-- The category tile in **Shop by Category**
-- The filter pill in the catalog bar
-- The category count and footer shortcut
-
----
-
-## 5. How to Add Product Images
-
-### Naming Convention
-Place product images inside `public/images/products/` using lowercase kebab-case filenames matching the product name:
-
-```text
-public/images/products/<brand-or-product-slug>.jpg
-```
-
-Examples:
-- `public/images/products/colgate-strong-teeth.jpg`
-- `public/images/products/surf-excel-easy-wash.png`
-- `public/images/products/tata-salt.webp`
-
-Recommended image guidelines:
-- Square **1:1 aspect ratio** (e.g., 600×600 px) with a clean white or light neutral background
-- File size under **150 KB** for fast mobile loading
-- Reference the image in `public/data/products.csv` as `images/products/your-file.jpg` (relative path, no leading `/`)
-- If an image path is blank or fails to load, SmartShop automatically falls back to `public/images/placeholder-product.svg`.
-
----
-
-## 6. How to Change Shop Name
-
-Open `config/store-config.js` and edit:
+Set `WHATSAPP_NUMBER` in `config/store-config.js` using country code + 10-digit mobile number with **no `+`, spaces, or dashes**:
 
 ```js
-SHOP_NAME: 'Your Actual Shop Name',
+WHATSAPP_NUMBER: '91<10-digit-number>',
 ```
 
-Reload (or rebuild before deploying). This automatically updates the page title, navbar brand, contact heading, footer, copyright line, and WhatsApp order message.
+When a customer clicks **Place Order on WhatsApp**, SmartShop validates the cart and customer fields, formats the complete itemized order, opens `https://wa.me/<WHATSAPP_NUMBER>?text=<ENCODED_MESSAGE>`, displays the message preview with a **Copy Message** button (plus a gentle tip if URL exceeds 4,000 chars), and keeps the cart safely intact until the customer clicks **"I've Sent It — Clear Cart"**.
 
 ---
 
-## 7. How to Change Owner Name
-
-In `config/store-config.js`:
-
-```js
-OWNER_NAME: 'Your Name',
-```
-
-Automatically updates the Contact section and Footer.
-
----
-
-## 8. How to Change Shop Address
-
-In `config/store-config.js`:
-
-```js
-SHOP_ADDRESS: 'Shop 5, Main Market, Your Area, City, State 380001',
-```
-
-Automatically updates the Contact section and Footer.
-
-You can also update `SHOP_PHONE`, `BUSINESS_HOURS`, `DELIVERY_NOTE`, `TAGLINE`, `SHOP_DESCRIPTION`, `SHOP_LOGO`, `CURRENCY`, and `CURRENCY_LOCALE` in the same file.
-
----
-
-## 9. How to Configure WhatsApp Number
-
-In `config/store-config.js`:
-
-```js
-WHATSAPP_NUMBER: '919876543210',
-```
-
-Format rules:
-- Use your country code followed by your 10-digit mobile number **without `+`, spaces, or dashes**.
-- For India (`+91`), a mobile number like `98765 43210` becomes `919876543210`.
-- If a 10-digit number is entered, the app automatically prepends `91`.
-
-When a customer clicks **Place Order on WhatsApp**, SmartShop validates the cart and customer fields, generates the complete itemized order message, and opens:
-
-```text
-https://wa.me/WHATSAPP_NUMBER?text=ENCODED_MESSAGE
-```
-
-The customer must manually tap **Send** in WhatsApp. SmartShop **never** clears the cart just because WhatsApp was opened — the cart is cleared only if the customer clicks **"I've Sent It — Clear Cart"**.
-
----
-
-## 10. How to Deploy on Netlify
-
-### Option A: Deploy via Git (Recommended)
-1. Push this `SmartShop` folder to a GitHub, GitLab, or Bitbucket repository.
-2. Sign in to [Netlify](https://www.netlify.com/) and click **Add new site → Import an existing project**.
-3. Choose your repository.
-4. Netlify automatically detects `netlify.toml`:
-   - **Build command:** `node scripts/build.js`
-   - **Publish directory:** `public`
-5. Click **Deploy site**.
-
-Whenever you edit `public/data/products.csv` or `config/store-config.js` and push to Git, Netlify automatically validates your catalog, copies the latest config into `public/config/store-config.js`, and redeploys.
-
-### Option B: Manual Drag-and-Drop Deploy
-1. Run `npm run build` locally (this validates CSV and updates `public/config/store-config.js`).
-2. Drag and drop the `public/` folder into Netlify Drop (**Sites → Add new site → Deploy manually**).
-
----
-
-## Running Automated Tests
-
-Run unit tests (CSV parsing, validation, XSS URL filtering, cart totals, WhatsApp formatting):
+## 10. Testing
 
 ```bash
+# Validate config, THEME hex colors, CSV, and sync public/config/
+npm run build
+
+# Run 12 Node unit tests (CSV, validation, URL sanitizer, cart math, WhatsApp)
 npm run test:unit
-```
 
-Run Playwright end-to-end tests (catalog loading, search, filters, sorting, cart persistence, live CSV price override, checkout validation, WhatsApp URL, confirmation flow, missing image fallback, missing CSV handling, XSS safety, and mobile responsiveness across 320px–1440px):
-
-```bash
+# Run 12 Playwright Chromium E2E tests (UI, filters, cart, checkout, XSS, responsive)
 npm run test:e2e
 ```
 
-(Requires Python 3 with `playwright` installed.)
+---
+
+## 11. Netlify Deployment
+
+`netlify.toml` is pre-configured:
+- **Build command:** `node scripts/build.js`
+- **Publish directory:** `public`
+- **Headers:** `Content-Security-Policy`, `X-Content-Type-Options: nosniff`, `X-Frame-Options: SAMEORIGIN`, `Referrer-Policy`, `Permissions-Policy`, `no-store` for `products.csv` & `store-config.js`, caching for static assets.
+- **404 page:** Netlify automatically serves `public/404.html` with HTTP `404`.
+
+See [DEPLOYMENT_GUIDE.md](DEPLOYMENT_GUIDE.md) for Git-connected and manual Netlify Drop steps.
+
+---
+
+## 12. Multi-Shop Reuse
+
+To launch a separate storefront for a different local retail shop, copy the template folder, remove `.git`, update `config/store-config.js` (including a unique `CART_STORAGE_KEY` and `THEME`), replace `public/data/products.csv` and images, customize promo banner copy in `public/index.html`, run tests, and deploy independently to its own Netlify site.
+
+See [MULTI_SHOP_SETUP_GUIDE.md](MULTI_SHOP_SETUP_GUIDE.md) for the full workflow.
+
+---
+
+## 13. Known Limitations
+
+- **Frontend-only / no order tracking backend:** Customers must manually tap **Send** inside WhatsApp; there is no database, inventory auto-deduction, or online payment gateway.
+- **Sample data shipped in template:** Sample store identity, placeholder WhatsApp number (`919876543210`), placeholder `.example` email (unused in UI), and 47 sample products/SVG packshots must be replaced before live launch.
+- **Social link previews require absolute URLs:** Update `og:image` / `twitter:image` in `public/index.html` to full `https://<live-domain>/images/hero-essentials.jpg` after deployment because crawlers do not run JavaScript.
+- **Very large orders (`wa.me` URL length):** All 44 in-stock items at qty 2 generate a 7,384-char encoded URL; older mobile browsers may trim URLs above ~4,000 chars (mitigated by the **Copy Message** button and warning notice).
+- **CDN dependency:** Bootstrap 5.3.3, Bootstrap Icons 1.11.3 (all with SHA-384 SRI hashes), and Google Fonts load from public CDNs.
+- **Test assertions tied to sample fixtures:** Update expected shop name, WhatsApp number, and product count assertions in `tests/test_e2e.py` after loading a real store's data.
+
+---
+
+## Documentation Index
+
+- [OWNER_SETUP_GUIDE.md](OWNER_SETUP_GUIDE.md) — field-by-field store config guide
+- [PRODUCT_DATA_GUIDE.md](PRODUCT_DATA_GUIDE.md) — CSV inventory & image guide
+- [MULTI_SHOP_SETUP_GUIDE.md](MULTI_SHOP_SETUP_GUIDE.md) — cloning for independent shops
+- [DEPLOYMENT_GUIDE.md](DEPLOYMENT_GUIDE.md) — Netlify deployment walkthrough
+- [ASSET_AUDIT.md](ASSET_AUDIT.md) — image audit & optimization log
+- [PRODUCTION_AUDIT.md](PRODUCTION_AUDIT.md) — Phase 2 security/a11y/data audit
+- [PRODUCTION_CHECKLIST.md](PRODUCTION_CHECKLIST.md) — pre-launch checklist
+- [REUSABLE_TEMPLATE_AUDIT.md](REUSABLE_TEMPLATE_AUDIT.md) — Phase 5 reusability audit
+- [RELEASE_NOTES.md](RELEASE_NOTES.md) — `v1.0.0` template release notes
+- [RELEASE_CHECKLIST.md](RELEASE_CHECKLIST.md) — release & post-config checklist
+- [FINAL_TEST_REPORT.md](FINAL_TEST_REPORT.md) — Phase 2 audit & test report
+- [PHASE3_REPORT.md](PHASE3_REPORT.md) / [PHASE4_REPORT.md](PHASE4_REPORT.md) / [PHASE5_REPORT.md](PHASE5_REPORT.md) / [PHASE6_REPORT.md](PHASE6_REPORT.md)
