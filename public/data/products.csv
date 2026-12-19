@@ -1,0 +1,48 @@
+id,name,category,price,image,description,availability,featured
+P001,Colgate Strong Teeth Toothpaste 200g,Oral Care,120,images/products/colgate-strong-teeth.svg,"Calcium-boost toothpaste for stronger teeth and fresh breath, suitable for daily family use.",In Stock,true
+P002,Closeup Everfresh Red Gel 150g,Oral Care,105,images/products/closeup-everfresh.svg,"Menthol-infused red gel toothpaste offering long-lasting fresh breath and gentle cleaning.",In Stock,false
+P003,Pepsodent Germicheck Toothpaste 200g,Oral Care,112,images/products/pepsodent-germicheck.svg,"Cavity-protection formula designed to fight everyday germs for up to 12 hours.",In Stock,false
+P004,Sensodyne Fresh Mint Toothpaste 70g,Oral Care,145,images/products/sensodyne-fresh-mint.svg,"Dentist-recommended daily toothpaste formulated to relieve tooth sensitivity.",In Stock,false
+P005,Oral-B Shiny Clean Toothbrush (Pack of 4),Oral Care,95,images/products/oral-b-toothbrush.svg,"Soft rounded bristles for gentle gum care and effective everyday plaque removal.",In Stock,false
+P006,Lux Velvet Touch Soap (Pack of 3),Bath & Body,135,images/products/lux-velvet-touch.svg,"Fragrant beauty soap enriched with floral oils for soft, smooth skin after every bath.",In Stock,true
+P007,Dove Cream Beauty Bathing Bar (Pack of 3),Bath & Body,195,images/products/dove-cream-bar.svg,"Mild cleanser with moisturizing cream to keep skin hydrated and gentle all day.",In Stock,true
+P008,Lifebuoy Total 10 Soap (Pack of 4),Bath & Body,140,images/products/lifebuoy-total-10.svg,"Trusted family bathing bar crafted for thorough cleansing and everyday protection.",In Stock,false
+P009,Dettol Original Bathing Soap (Pack of 4),Bath & Body,168,images/products/dettol-original-soap.svg,"Classic fresh-scent germ protection soap ideal for everyday hygiene.",In Stock,false
+P010,Dettol Liquid Handwash Refill 750ml,Bath & Body,115,images/products/dettol-handwash-refill.svg,"Hygienic pH-balanced liquid handwash refill pouch with fresh pine fragrance.",In Stock,false
+P011,Head & Shoulders Cool Menthol Shampoo 340ml,Hair Care,315,images/products/head-shoulders-menthol.svg,"Refreshing anti-dandruff shampoo with cooling menthol for clean, flake-free hair.",In Stock,true
+P012,Clinic Plus Strong & Long Shampoo 340ml,Hair Care,225,images/products/clinic-plus-shampoo.svg,"Milk protein formula that gently cleanses and nourishes hair from root to tip.",In Stock,false
+P013,Pantene Silky Smooth Care Shampoo 340ml,Hair Care,295,images/products/pantene-silky-smooth.svg,"Pro-vitamin nourishing shampoo that helps tame frizz and restore smooth shine.",In Stock,false
+P014,Parachute 100% Pure Coconut Oil 500ml,Hair Care,210,images/products/parachute-coconut-oil.svg,"Classic pure coconut hair oil with natural aroma for deep conditioning care.",In Stock,false
+P015,Dabur Amla Hair Oil 275ml,Hair Care,165,images/products/dabur-amla-oil.svg,"Enriched with amla extracts to keep hair looking dark, thick, and healthy.",In Stock,false
+P016,Pond's White Beauty Day Cream 50g,Skin Care,220,images/products/ponds-day-cream.svg,"Lightweight matte daily cream that evens skin tone and provides smooth hydration.",In Stock,true
+P017,Vaseline Intensive Care Cocoa Lotion 400ml,Skin Care,340,images/products/vaseline-cocoa-lotion.svg,"Deep-moisturizing body lotion with cocoa butter for dry and dull skin.",In Stock,false
+P018,Nivea Soft Light Moisturiser 200ml,Skin Care,285,images/products/nivea-soft-cream.svg,"Fast-absorbing everyday cream with vitamin E and jojoba oil for face, hands, and body.",In Stock,false
+P019,Himalaya Purifying Neem Face Wash 150ml,Skin Care,199,images/products/himalaya-neem-facewash.svg,"Soap-free herbal gel face wash with neem and turmeric to gently remove impurities.",Out of Stock,false
+P020,Dettol Antiseptic Liquid 250ml,Personal Care,152,images/products/dettol-antiseptic-liquid.svg,"Multi-purpose antiseptic solution for first aid, personal hygiene, and surface care.",In Stock,true
+P021,Nivea Fresh Active Deodorant Spray 150ml,Personal Care,240,images/products/nivea-fresh-deo.svg,"Crisp long-lasting body deodorant with ocean extracts for all-day freshness.",In Stock,false
+P022,"Whisper Ultra Clean Pads (XL, Pack of 15)",Personal Care,185,images/products/whisper-ultra-clean.svg,"Comfortable everyday sanitary pads with rapid absorption and secure fit.",In Stock,false
+P023,Gillette Guard Razor with 3 Blades,Personal Care,75,images/products/gillette-guard-razor.svg,"Simple, safe single-blade shaving razor with flexible pivoting head.",In Stock,false
+P024,Surf Excel Easy Wash Detergent 1kg,Home Cleaning,145,images/products/surf-excel-easy-wash.svg,"Stain-fighting laundry detergent powder that cleans tough spots even in quick wash.",In Stock,true
+P025,Vim Dishwash Gel Lemon 500ml,Home Cleaning,118,images/products/vim-dishwash-gel.svg,"Concentrated lemon dishwashing liquid that cuts grease cleanly with gentle fragrance.",In Stock,true
+P026,Harpic Power Plus Toilet Cleaner 1L,Home Cleaning,215,images/products/harpic-power-plus.svg,"Thick blue disinfectant formula for sparkling clean and odor-free bathrooms.",In Stock,false
+P027,Lizol Disinfectant Floor Cleaner Citrus 1L,Home Cleaning,205,images/products/lizol-floor-cleaner.svg,"Multi-surface floor cleaner leaving rooms hygienically clean with fresh citrus scent.",In Stock,false
+P028,Colin Glass & Surface Cleaner 500ml,Home Cleaning,108,images/products/colin-glass-cleaner.svg,"Streak-free shine spray for windows, mirrors, kitchen counters, and appliances.",In Stock,false
+P029,Tata Salt Vacuum Evaporated 1kg,Grocery,28,images/products/tata-salt.svg,"Iodized pure white cooking salt essential for every Indian kitchen.",In Stock,true
+P030,Aashirvaad Shudh Chakki Atta 5kg,Grocery,245,images/products/aashirvaad-atta.svg,"Whole wheat stone-ground flour for soft, fluffy everyday rotis and parathas.",In Stock,true
+P031,Fortune Sunlite Refined Sunflower Oil 1L,Grocery,148,images/products/fortune-sunflower-oil.svg,"Light, neutral cooking oil rich in vitamin E for everyday frying and sauteing.",In Stock,false
+P032,India Gate Basmati Rice Classic 1kg,Grocery,160,images/products/india-gate-basmati.svg,"Aged long-grain aromatic basmati rice ideal for pulao, jeera rice, and biryani.",In Stock,false
+P033,Tata Sampann Unpolished Toor Dal 1kg,Grocery,185,images/products/tata-toor-dal.svg,"Protein-rich unpolished yellow pigeon peas with natural taste and fast cooking.",In Stock,false
+P034,Amul Pure Ghee 500ml,Grocery,335,images/products/amul-pure-ghee.svg,"Traditional aromatic clarified butter made from fresh dairy cream.",Out of Stock,false
+P035,Parle-G Gold Biscuits 1kg,Snacks & Food,110,images/products/parle-g-gold.svg,"Classic crisp glucose biscuits loved with morning tea and evening snacks.",In Stock,true
+P036,Britannia Good Day Cashew Cookies 600g,Snacks & Food,125,images/products/good-day-cashew.svg,"Rich buttery cookies baked with crunchy cashew pieces for teatime sharing.",In Stock,false
+P037,Maggi 2-Minute Masala Noodles (Pack of 6),Snacks & Food,84,images/products/maggi-masala-noodles.svg,"Family pack of classic instant noodles with signature masala tastemaker.",In Stock,true
+P038,Haldiram's Aloo Bhujia 400g,Snacks & Food,115,images/products/haldirams-aloo-bhujia.svg,"Crispy spiced potato-and-gram-flour namkeen snack ready to serve anytime.",In Stock,false
+P039,Kissan Fresh Tomato Ketchup 500g,Snacks & Food,98,images/products/kissan-tomato-ketchup.svg,"Tangy-sweet tomato ketchup squeeze pouch perfect for snacks and sandwiches.",In Stock,false
+P040,Tata Tea Gold Leaf Tea 500g,Beverages,295,images/products/tata-tea-gold.svg,"Rich blend of Assam CTC and gently rolled long leaves for fragrant chai.",In Stock,true
+P041,Brooke Bond Red Label Tea 500g,Beverages,265,images/products/red-label-tea.svg,"Strong, balanced everyday black tea brewed for warmth and rich aroma.",In Stock,false
+P042,Bru Instant Coffee Jar 100g,Beverages,225,images/products/bru-instant-coffee.svg,"Smooth coffee-chicory blend that dissolves quickly in hot milk or water.",In Stock,false
+P043,Real Fruit Power Mixed Fruit Juice 1L,Beverages,130,images/products/real-mixed-fruit.svg,"Refreshing tetra-pack fruit beverage combining nine classic fruit flavors.",In Stock,false
+P044,Scotch-Brite Scrub Pad (Pack of 3),Household Essentials,65,images/products/scotch-brite-scrub.svg,"Durable stainless-steel-safe kitchen scrub pads for stubborn cookware grime.",In Stock,false
+P045,Goodknight Gold Flash Liquid Refill 45ml,Household Essentials,82,images/products/goodknight-refill.svg,"Effective mosquito repellent liquid refill compatible with standard vaporizer units.",Out of Stock,false
+P046,Duracell AA Alkaline Batteries (Pack of 4),Household Essentials,165,images/products/duracell-aa.svg,"Long-lasting everyday alkaline batteries for remotes, clocks, and torches.",In Stock,false
+P047,Origami Soft Tissue Paper Box (100 Pulls),Household Essentials,92,images/products/origami-tissues.svg,"Soft 2-ply facial tissue box suitable for home desks, dining tables, and cars.",In Stock,false

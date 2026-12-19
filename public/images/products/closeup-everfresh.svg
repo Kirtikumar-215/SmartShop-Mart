@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320" width="320" height="320" role="img" aria-label="Closeup Everfresh Red Gel 150g">
+  <defs>
+    <linearGradient id="g" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E11D48"/>
+      <stop offset="100%" stop-color="#9F1239"/>
+    </linearGradient>
+    <radialGradient id="sh" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="rgba(15,23,42,0.22)"/>
+      <stop offset="100%" stop-color="rgba(15,23,42,0)"/>
+    </radialGradient>
+  </defs>
+  <rect width="320" height="320" fill="#FFF1F2"/>
+  <circle cx="268" cy="54" r="34" fill="#FFE4E6" opacity="0.28"/>
+  <circle cx="54" cy="264" r="40" fill="#FFE4E6" opacity="0.22"/>
+  <ellipse cx="160" cy="274" rx="86" ry="13" fill="url(#sh)"/>
+  
+        <rect x="86" y="48" width="148" height="22" rx="4" fill="#9F1239"/>
+        <path d="M88 68h144l-14 148c-2 10-8 16-18 16h-80c-10 0-16-6-18-16L88 68z" fill="url(#g)"/>
+        <rect x="132" y="232" width="56" height="24" rx="5" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="2"/>
+        <line x1="142" y1="234" x2="142" y2="254" stroke="#E2E8F0" stroke-width="2"/>
+        <line x1="154" y1="234" x2="154" y2="254" stroke="#E2E8F0" stroke-width="2"/>
+        <line x1="166" y1="234" x2="166" y2="254" stroke="#E2E8F0" stroke-width="2"/>
+        <line x1="178" y1="234" x2="178" y2="254" stroke="#E2E8F0" stroke-width="2"/>
+        <path d="M98 84h20l-6 116h-6z" fill="#FFFFFF" opacity="0.18"/>
+        <rect x="108" y="96" width="104" height="92" rx="14" fill="rgba(0,0,0,0.12)"/>
+        
+    <text x="160" y="122" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="16" font-weight="800" fill="#FFFFFF" letter-spacing="0.2">Closeup</text>
+    <text x="160" y="145" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12" font-weight="600" fill="rgba(255,255,255,0.92)">Everfresh Gel</text>
+    <rect x="128" y="166" width="64" height="20" rx="10" fill="rgba(255,255,255,0.22)"/>
+    <text x="160" y="180" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="10.5" font-weight="700" fill="#FFFFFF">150g</text>
+  
+      
+</svg>

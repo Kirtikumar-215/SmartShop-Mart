@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320" width="320" height="320" role="img" aria-label="Surf Excel Easy Wash Detergent 1kg">
+  <defs>
+    <linearGradient id="g" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1D4ED8"/>
+      <stop offset="100%" stop-color="#1E3A8A"/>
+    </linearGradient>
+    <radialGradient id="sh" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="rgba(15,23,42,0.22)"/>
+      <stop offset="100%" stop-color="rgba(15,23,42,0)"/>
+    </radialGradient>
+  </defs>
+  <rect width="320" height="320" fill="#EFF6FF"/>
+  <circle cx="268" cy="54" r="34" fill="#FACC15" opacity="0.28"/>
+  <circle cx="54" cy="264" r="40" fill="#FACC15" opacity="0.22"/>
+  <ellipse cx="160" cy="274" rx="86" ry="13" fill="url(#sh)"/>
+  
+        <path d="M84 62 Q160 52 236 62 L248 248 Q160 264 72 248 Z" fill="url(#g)"/>
+        <rect x="86" y="64" width="148" height="12" rx="4" fill="rgba(0,0,0,0.15)"/>
+        <path d="M90 236 Q160 248 230 236" stroke="rgba(255,255,255,0.25)" stroke-width="3" fill="none"/>
+        <path d="M98 92 L114 92 L106 218 L92 218 Z" fill="#FFFFFF" opacity="0.12"/>
+        <rect x="96" y="102" width="128" height="108" rx="16" fill="rgba(0,0,0,0.14)"/>
+        
+    <text x="160" y="130" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="16" font-weight="800" fill="#FFFFFF" letter-spacing="0.2">Surf Excel</text>
+    <text x="160" y="153" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12" font-weight="600" fill="rgba(255,255,255,0.92)">Easy Wash</text>
+    <rect x="128" y="174" width="64" height="20" rx="10" fill="rgba(255,255,255,0.22)"/>
+    <text x="160" y="188" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="10.5" font-weight="700" fill="#FFFFFF">1kg</text>
+  
+      
+</svg>

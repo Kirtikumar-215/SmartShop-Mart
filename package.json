@@ -1,0 +1,17 @@
+{
+  "name": "smartshop-ecommerce",
+  "version": "1.0.0",
+  "description": "Mobile-first multi-category CSV-driven e-commerce website with WhatsApp Click-to-Chat ordering.",
+  "private": true,
+  "scripts": {
+    "start": "node scripts/serve.js",
+    "build": "node scripts/build.js",
+    "generate-images": "node scripts/generate-product-svgs.js",
+    "test:unit": "node tests/unit.test.js",
+    "test:e2e": "python tests/test_e2e.py",
+    "test": "node tests/unit.test.js && python tests/test_e2e.py"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

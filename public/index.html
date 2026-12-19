@@ -1,0 +1,948 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Browse daily essentials, groceries, personal care, and household products and order directly on WhatsApp." />
+    <meta name="theme-color" content="#0E6F4E" />
+    <title>Loading Store…</title>
+
+    <link rel="icon" type="image/svg+xml" href="images/logo.svg" data-shop-favicon />
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Bootstrap 5 CSS & Icons -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH"
+      crossorigin="anonymous"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+      rel="stylesheet"
+      integrity="sha384-XGjxtQfXaH2tnPFa9x+ruJTuLE3Aa6LhHSWRr1XeTyhezb4abCG4ccI5AkVDxqC+"
+      crossorigin="anonymous"
+    />
+
+    <!-- Store Styles -->
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#catalog">Skip to products</a>
+
+    <!-- Top Announcement Bar -->
+    <div class="announcement-bar" role="region" aria-label="Store announcement">
+      <div class="container d-flex flex-wrap justify-content-center justify-content-md-between align-items-center gap-2">
+        <span class="d-inline-flex align-items-center gap-2">
+          <i class="bi bi-whatsapp" aria-hidden="true"></i>
+          <span>Easy WhatsApp ordering — no sign-up required</span>
+        </span>
+        <span class="d-none d-md-inline-flex align-items-center gap-3">
+          <span class="d-inline-flex align-items-center gap-1">
+            <i class="bi bi-clock" aria-hidden="true"></i>
+            <span data-shop-field="BUSINESS_HOURS">Open Daily</span>
+          </span>
+          <a href="#contact" class="announcement-link" data-shop-tel-link>
+            <i class="bi bi-telephone" aria-hidden="true"></i>
+            <span data-shop-field="SHOP_PHONE">Call Store</span>
+          </a>
+        </span>
+      </div>
+    </div>
+
+    <!-- Sticky Navigation Bar -->
+    <header class="site-header sticky-top" id="siteHeader">
+      <nav class="navbar navbar-expand-lg py-2 py-lg-3" aria-label="Main navigation">
+        <div class="container gap-2 gap-lg-3 flex-wrap flex-lg-nowrap">
+          <!-- Brand -->
+          <a class="navbar-brand d-flex align-items-center gap-2 me-auto me-lg-2 min-w-0" href="#top" id="brandLink">
+            <img
+              src="images/logo.svg"
+              alt=""
+              width="40"
+              height="40"
+              class="brand-logo flex-shrink-0"
+              data-shop-logo
+            />
+            <span class="d-flex flex-column min-w-0">
+              <span class="brand-name text-truncate" data-shop-field="SHOP_NAME">Store</span>
+              <span class="brand-tagline text-truncate d-none d-sm-block" data-shop-field="TAGLINE">Daily Essentials</span>
+            </span>
+          </a>
+
+          <!-- Mobile Actions -->
+          <div class="d-flex align-items-center gap-2 order-lg-3">
+            <a
+              href="#contact"
+              class="btn btn-icon btn-light d-none d-sm-inline-flex d-lg-none"
+              aria-label="Store contact information"
+            >
+              <i class="bi bi-geo-alt" aria-hidden="true"></i>
+            </a>
+            <button
+              type="button"
+              class="btn btn-cart position-relative d-inline-flex align-items-center gap-2"
+              data-bs-toggle="offcanvas"
+              data-bs-target="#cartOffcanvas"
+              aria-controls="cartOffcanvas"
+              aria-label="Open shopping cart"
+              id="headerCartBtn"
+            >
+              <span class="cart-icon-wrap">
+                <i class="bi bi-bag" aria-hidden="true"></i>
+                <span class="cart-badge d-none" data-cart-count aria-live="polite">0</span>
+              </span>
+              <span class="d-none d-md-flex flex-column text-start lh-1">
+                <span class="cart-btn-label">Cart</span>
+                <span class="cart-btn-total" data-cart-total-short>₹0</span>
+              </span>
+            </button>
+            <button
+              class="navbar-toggler border-0 shadow-none p-2"
+              type="button"
+              data-bs-toggle="collapse"
+              data-bs-target="#navLinks"
+              aria-controls="navLinks"
+              aria-expanded="false"
+              aria-label="Toggle navigation"
+            >
+              <i class="bi bi-list fs-4" aria-hidden="true"></i>
+            </button>
+          </div>
+
+          <!-- Search Bar (full width row on mobile, inline on desktop) -->
+          <form
+            class="header-search order-4 order-lg-2 flex-lg-grow-1 w-100 w-lg-auto"
+            role="search"
+            id="headerSearchForm"
+            novalidate
+          >
+            <label for="searchInput" class="visually-hidden">Search products</label>
+            <div class="search-input-group">
+              <i class="bi bi-search search-icon" aria-hidden="true"></i>
+              <input
+                type="search"
+                class="form-control"
+                id="searchInput"
+                placeholder="Search toothpaste, soap, atta, tea…"
+                autocomplete="off"
+                enterkeyhint="search"
+              />
+              <button
+                type="button"
+                class="search-clear-btn d-none"
+                id="searchClearBtn"
+                aria-label="Clear search"
+              >
+                <i class="bi bi-x-lg" aria-hidden="true"></i>
+              </button>
+            </div>
+          </form>
+
+          <!-- Collapsible Nav Links -->
+          <div class="collapse navbar-collapse order-5 order-lg-2 flex-lg-grow-0" id="navLinks">
+            <ul class="navbar-nav ms-lg-1 gap-lg-1 pt-2 pt-lg-0">
+              <li class="nav-item">
+                <a class="nav-link" href="#categories">Categories</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#featured">Featured</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#catalog">Shop All</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#contact">Contact</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main id="top">
+      <!-- Data Load Error Banner (hidden by default) -->
+      <div class="container mt-3 d-none" id="catalogErrorAlert" role="alert" aria-live="assertive">
+        <div class="alert alert-danger d-flex flex-column flex-sm-row align-items-sm-center justify-content-between gap-3 rounded-4 border-0 shadow-sm mb-0">
+          <div class="d-flex align-items-start gap-2">
+            <i class="bi bi-exclamation-triangle-fill fs-5 mt-1" aria-hidden="true"></i>
+            <div>
+              <strong class="d-block">Unable to load products right now</strong>
+              <span class="small" id="catalogErrorMessage">Please check your connection or make sure products.csv is available.</span>
+            </div>
+          </div>
+          <button type="button" class="btn btn-sm btn-danger px-3 rounded-pill flex-shrink-0" id="retryLoadBtn">
+            <i class="bi bi-arrow-clockwise me-1" aria-hidden="true"></i>Retry
+          </button>
+        </div>
+      </div>
+
+      <!-- Hero Section -->
+      <section class="hero-section pt-3 pt-md-4 pb-4 pb-md-5" aria-label="Welcome banner">
+        <div class="container">
+          <div class="hero-card">
+            <img
+              src="images/hero-essentials.jpg"
+              alt="Fresh everyday groceries and household essentials in a woven basket"
+              class="hero-bg-img"
+              loading="eager"
+              data-fallback-hide="true"
+            />
+            <div class="hero-overlay" aria-hidden="true"></div>
+            <div class="hero-content">
+              <span class="hero-eyebrow">
+                <i class="bi bi-patch-check-fill" aria-hidden="true"></i>
+                Trusted Local Retail Store
+              </span>
+              <h1 class="hero-title">
+                Everyday essentials,<br />
+                ordered on <span class="text-brand">WhatsApp</span>
+              </h1>
+              <p class="hero-subtitle" data-shop-field="SHOP_DESCRIPTION">
+                Browse daily groceries, personal care, home cleaning, snacks, and household essentials from our catalog.
+              </p>
+              <div class="d-flex flex-wrap gap-2 gap-sm-3 mt-4">
+                <a href="#catalog" class="btn btn-brand btn-lg rounded-pill px-4">
+                  Shop All Products
+                  <i class="bi bi-arrow-right ms-2" aria-hidden="true"></i>
+                </a>
+                <a href="#featured" class="btn btn-outline-dark btn-lg rounded-pill px-4 bg-white-soft">
+                  View Featured
+                </a>
+              </div>
+              <div class="hero-trust-row mt-4">
+                <div class="hero-trust-item">
+                  <i class="bi bi-grid-3x3-gap" aria-hidden="true"></i>
+                  <span><strong id="heroCategoryCount">—</strong> Categories</span>
+                </div>
+                <div class="hero-trust-item">
+                  <i class="bi bi-box-seam" aria-hidden="true"></i>
+                  <span><strong id="heroProductCount">—</strong> Products</span>
+                </div>
+                <div class="hero-trust-item">
+                  <i class="bi bi-whatsapp" aria-hidden="true"></i>
+                  <span>Direct Store Chat</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Categories Section (Dynamically Generated from CSV) -->
+      <section class="section-space pt-2" id="categories" aria-labelledby="categoriesHeading">
+        <div class="container">
+          <div class="section-header">
+            <div>
+              <h2 class="section-title" id="categoriesHeading">Shop by Category</h2>
+              <p class="section-subtitle">Browse every department stocked in our store</p>
+            </div>
+            <a href="#catalog" class="section-link" id="viewAllCategoriesLink">
+              View All <i class="bi bi-chevron-right" aria-hidden="true"></i>
+            </a>
+          </div>
+          <div class="categories-strip" id="categoriesGrid" aria-live="polite">
+            <div class="skeleton-pill"></div>
+            <div class="skeleton-pill"></div>
+            <div class="skeleton-pill"></div>
+            <div class="skeleton-pill"></div>
+            <div class="skeleton-pill"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Trending Products Section -->
+      <section class="section-space pt-1" id="trending" aria-labelledby="trendingHeading">
+        <div class="container">
+          <div class="section-header">
+            <div>
+              <span class="section-kicker">Popular Picks</span>
+              <h2 class="section-title" id="trendingHeading">Trending Right Now</h2>
+            </div>
+            <a href="#catalog" class="section-link">
+              See More <i class="bi bi-chevron-right" aria-hidden="true"></i>
+            </a>
+          </div>
+          <div class="row row-cols-2 row-cols-md-3 row-cols-lg-4 g-2 g-sm-3 g-lg-4" id="trendingGrid">
+            <!-- Populated dynamically from CSV -->
+          </div>
+        </div>
+      </section>
+
+      <!-- Promotional Banners -->
+      <section class="section-space pt-1" aria-label="Featured promotions">
+        <div class="container">
+          <div class="row g-3 g-lg-4">
+            <div class="col-12 col-md-6">
+              <article class="promo-banner promo-cleaning">
+                <img
+                  src="images/promo-cleaning.jpg"
+                  alt="Sparkling home cleaning supplies and folded towels"
+                  class="promo-bg-img"
+                  loading="eager"
+                  data-fallback-hide="true"
+                />
+                <div class="promo-overlay promo-overlay-mint" aria-hidden="true"></div>
+                <div class="promo-content">
+                  <span class="promo-tag">Home Care</span>
+                  <h3 class="promo-title">Spotless home, everyday value</h3>
+                  <p class="promo-text">Detergents, dishwash gels, floor and glass cleaners ready for pickup or delivery.</p>
+                  <button type="button" class="btn btn-sm btn-brand rounded-pill px-3" data-jump-category="Home Cleaning">
+                    Explore Cleaning <i class="bi bi-arrow-right ms-1" aria-hidden="true"></i>
+                  </button>
+                </div>
+              </article>
+            </div>
+            <div class="col-12 col-md-6">
+              <article class="promo-banner promo-snacks">
+                <img
+                  src="images/promo-snacks.jpg"
+                  alt="Warm chai, golden biscuits, cashews, and fresh fruit juice"
+                  class="promo-bg-img"
+                  loading="eager"
+                  data-fallback-hide="true"
+                />
+                <div class="promo-overlay promo-overlay-warm" aria-hidden="true"></div>
+                <div class="promo-content">
+                  <span class="promo-tag promo-tag-warm">Teatime Favorites</span>
+                  <h3 class="promo-title">Snacks, biscuits &amp; fresh chai</h3>
+                  <p class="promo-text">Stock up on noodles, cookies, namkeen, and family tea packs in one quick order.</p>
+                  <button type="button" class="btn btn-sm btn-dark rounded-pill px-3" data-jump-category="Snacks & Food">
+                    Browse Snacks <i class="bi bi-arrow-right ms-1" aria-hidden="true"></i>
+                  </button>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Featured Products Section -->
+      <section class="section-space pt-1" id="featured" aria-labelledby="featuredHeading">
+        <div class="container">
+          <div class="section-header">
+            <div>
+              <span class="section-kicker">Store Highlights</span>
+              <h2 class="section-title" id="featuredHeading">Featured Products</h2>
+            </div>
+            <button type="button" class="btn btn-link section-link p-0 text-decoration-none" id="filterFeaturedBtn">
+              Filter Featured in Catalog <i class="bi bi-funnel ms-1" aria-hidden="true"></i>
+            </button>
+          </div>
+          <div class="row row-cols-2 row-cols-md-3 row-cols-lg-4 g-2 g-sm-3 g-lg-4" id="featuredGrid">
+            <!-- Populated dynamically from CSV -->
+          </div>
+        </div>
+      </section>
+
+      <!-- Full Product Catalog Section -->
+      <section class="section-space catalog-section" id="catalog" aria-labelledby="catalogHeading">
+        <div class="container">
+          <div class="section-header flex-column flex-md-row align-items-md-end mb-3">
+            <div>
+              <span class="section-kicker">Complete Catalog</span>
+              <h2 class="section-title" id="catalogHeading">All Products</h2>
+              <p class="section-subtitle mb-0" id="catalogCountText" aria-live="polite">Loading products…</p>
+            </div>
+            <div class="catalog-controls d-flex flex-wrap align-items-center gap-2 mt-2 mt-md-0">
+              <button
+                type="button"
+                class="btn btn-sm btn-filter-toggle"
+                id="featuredOnlyToggle"
+                aria-pressed="false"
+              >
+                <i class="bi bi-star me-1" aria-hidden="true"></i>Featured Only
+              </button>
+              <button
+                type="button"
+                class="btn btn-sm btn-filter-toggle"
+                id="inStockOnlyToggle"
+                aria-pressed="false"
+              >
+                <i class="bi bi-check2-circle me-1" aria-hidden="true"></i>In Stock
+              </button>
+              <div class="sort-select-wrap">
+                <label for="sortSelect" class="visually-hidden">Sort products</label>
+                <select id="sortSelect" class="form-select form-select-sm">
+                  <option value="default">Sort: Recommended</option>
+                  <option value="price-asc">Price: Low to High</option>
+                  <option value="price-desc">Price: High to Low</option>
+                  <option value="name-asc">Name: A to Z</option>
+                </select>
+              </div>
+            </div>
+          </div>
+
+          <!-- Dynamic Category Filter Pills -->
+          <div class="filter-pills-scroll mb-3 mb-md-4" role="tablist" aria-label="Filter products by category" id="categoryFilterBar">
+            <!-- Populated dynamically -->
+          </div>
+
+          <!-- Active Filters Summary -->
+          <div class="active-filters d-none mb-3" id="activeFiltersBar" aria-live="polite">
+            <span class="small text-secondary me-1">Active:</span>
+            <div class="d-flex flex-wrap gap-2 align-items-center" id="activeFiltersChips"></div>
+            <button type="button" class="btn btn-link btn-sm text-danger p-0 ms-auto" id="clearAllFiltersBtn">
+              Reset all
+            </button>
+          </div>
+
+          <!-- Product Grid -->
+          <div class="row row-cols-2 row-cols-md-3 row-cols-lg-4 g-2 g-sm-3 g-lg-4" id="productGrid" aria-live="polite">
+            <!-- Loading skeletons -->
+            <div class="col"><div class="product-skeleton"></div></div>
+            <div class="col"><div class="product-skeleton"></div></div>
+            <div class="col"><div class="product-skeleton"></div></div>
+            <div class="col"><div class="product-skeleton"></div></div>
+          </div>
+
+          <!-- Empty Search / Filter State -->
+          <div class="empty-state d-none text-center py-5" id="emptyCatalogState">
+            <div class="empty-state-icon mx-auto mb-3">
+              <i class="bi bi-search" aria-hidden="true"></i>
+            </div>
+            <h3 class="h5 fw-bold mb-2">No matching products found</h3>
+            <p class="text-secondary mb-4 mx-auto empty-state-text">
+              Try a different keyword, clear your category filter, or switch off the stock filter to browse the full catalog.
+            </p>
+            <button type="button" class="btn btn-brand rounded-pill px-4" id="emptyClearFiltersBtn">
+              Show All Products
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Why Shop With Us Section -->
+      <section class="section-space" aria-labelledby="whyHeading">
+        <div class="container">
+          <div class="section-header justify-content-center text-center mb-4">
+            <div>
+              <span class="section-kicker">Neighborhood Promise</span>
+              <h2 class="section-title" id="whyHeading">Why Shop With Us</h2>
+            </div>
+          </div>
+          <div class="row g-3 g-lg-4">
+            <div class="col-12 col-sm-6 col-lg-3">
+              <div class="feature-card h-100">
+                <div class="feature-icon"><i class="bi bi-whatsapp" aria-hidden="true"></i></div>
+                <h3 class="h6 fw-bold mb-1">Instant WhatsApp Orders</h3>
+                <p class="small text-secondary mb-0">Build your cart, add your address, and send your complete itemized order directly to our shop chat.</p>
+              </div>
+            </div>
+            <div class="col-12 col-sm-6 col-lg-3">
+              <div class="feature-card h-100">
+                <div class="feature-icon"><i class="bi bi-tags" aria-hidden="true"></i></div>
+                <h3 class="h6 fw-bold mb-1">Transparent INR Pricing</h3>
+                <p class="small text-secondary mb-0">Clear pricing on every item with automatic subtotal and grand total calculation before you message us.</p>
+              </div>
+            </div>
+            <div class="col-12 col-sm-6 col-lg-3">
+              <div class="feature-card h-100">
+                <div class="feature-icon"><i class="bi bi-shield-check" aria-hidden="true"></i></div>
+                <h3 class="h6 fw-bold mb-1">Trusted Everyday Brands</h3>
+                <p class="small text-secondary mb-0">Genuine household, grocery, and personal care products sourced fresh for regular family shopping.</p>
+              </div>
+            </div>
+            <div class="col-12 col-sm-6 col-lg-3">
+              <div class="feature-card h-100">
+                <div class="feature-icon"><i class="bi bi-person-check" aria-hidden="true"></i></div>
+                <h3 class="h6 fw-bold mb-1">No Account Needed</h3>
+                <p class="small text-secondary mb-0">No passwords, apps, or online card entry — just quick local service from people you can call anytime.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact Section -->
+      <section class="section-space pt-0" id="contact" aria-labelledby="contactHeading">
+        <div class="container">
+          <div class="contact-panel">
+            <div class="row g-4 align-items-center">
+              <div class="col-12 col-lg-6">
+                <span class="section-kicker">Visit or Call Us</span>
+                <h2 class="section-title mb-2" id="contactHeading">Get in Touch with <span data-shop-field="SHOP_NAME">Our Store</span></h2>
+                <p class="text-secondary mb-4" data-shop-field="DELIVERY_NOTE">
+                  Same-day local delivery on orders confirmed via WhatsApp.
+                </p>
+                <div class="d-flex flex-wrap gap-2">
+                  <a href="#" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp rounded-pill px-4" id="contactWhatsappLink">
+                    <i class="bi bi-whatsapp me-2" aria-hidden="true"></i>Chat on WhatsApp
+                  </a>
+                  <a href="#" class="btn btn-outline-dark rounded-pill px-4" data-shop-tel-link>
+                    <i class="bi bi-telephone me-2" aria-hidden="true"></i>Call Store
+                  </a>
+                </div>
+              </div>
+              <div class="col-12 col-lg-6">
+                <div class="row g-3">
+                  <div class="col-12 col-sm-6">
+                    <div class="contact-item">
+                      <i class="bi bi-geo-alt-fill contact-icon" aria-hidden="true"></i>
+                      <div>
+                        <span class="contact-label">Store Address</span>
+                        <p class="mb-0 small fw-medium" data-shop-field="SHOP_ADDRESS">—</p>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="col-12 col-sm-6">
+                    <div class="contact-item">
+                      <i class="bi bi-person-badge-fill contact-icon" aria-hidden="true"></i>
+                      <div>
+                        <span class="contact-label">Proprietor</span>
+                        <p class="mb-0 small fw-medium" data-shop-field="OWNER_NAME">—</p>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="col-12 col-sm-6">
+                    <div class="contact-item">
+                      <i class="bi bi-telephone-fill contact-icon" aria-hidden="true"></i>
+                      <div>
+                        <span class="contact-label">Phone / WhatsApp</span>
+                        <p class="mb-0 small fw-medium" data-shop-field="SHOP_PHONE">—</p>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="col-12 col-sm-6">
+                    <div class="contact-item">
+                      <i class="bi bi-clock-fill contact-icon" aria-hidden="true"></i>
+                      <div>
+                        <span class="contact-label">Opening Hours</span>
+                        <p class="mb-0 small fw-medium" data-shop-field="BUSINESS_HOURS">—</p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+      <div class="container">
+        <div class="row g-4 pb-4">
+          <div class="col-12 col-lg-5">
+            <div class="d-flex align-items-center gap-2 mb-3">
+              <img src="images/logo.svg" alt="" width="38" height="38" class="brand-logo" data-shop-logo />
+              <div>
+                <div class="footer-brand" data-shop-field="SHOP_NAME">Store</div>
+                <div class="small footer-muted" data-shop-field="TAGLINE">Daily Essentials</div>
+              </div>
+            </div>
+            <p class="small footer-muted mb-3 footer-desc" data-shop-field="SHOP_DESCRIPTION"></p>
+            <p class="small footer-muted mb-0">
+              Proprietor: <strong class="text-white" data-shop-field="OWNER_NAME">—</strong>
+            </p>
+          </div>
+          <div class="col-6 col-md-4 col-lg-2">
+            <h3 class="footer-heading">Quick Links</h3>
+            <ul class="list-unstyled footer-links">
+              <li><a href="#top">Home</a></li>
+              <li><a href="#categories">Categories</a></li>
+              <li><a href="#featured">Featured</a></li>
+              <li><a href="#catalog">Shop All</a></li>
+              <li><a href="#contact">Contact</a></li>
+            </ul>
+          </div>
+          <div class="col-6 col-md-4 col-lg-2">
+            <h3 class="footer-heading">Categories</h3>
+            <ul class="list-unstyled footer-links" id="footerCategoryLinks">
+              <!-- Populated dynamically from CSV -->
+            </ul>
+          </div>
+          <div class="col-12 col-md-4 col-lg-3">
+            <h3 class="footer-heading">Store Info</h3>
+            <p class="small footer-muted mb-2">
+              <i class="bi bi-geo-alt me-1" aria-hidden="true"></i>
+              <span data-shop-field="SHOP_ADDRESS">—</span>
+            </p>
+            <p class="small footer-muted mb-2">
+              <i class="bi bi-telephone me-1" aria-hidden="true"></i>
+              <a href="#" class="footer-contact-link" data-shop-tel-link>
+                <span data-shop-field="SHOP_PHONE">—</span>
+              </a>
+            </p>
+            <p class="small footer-muted mb-0">
+              <i class="bi bi-clock me-1" aria-hidden="true"></i>
+              <span data-shop-field="BUSINESS_HOURS">—</span>
+            </p>
+          </div>
+        </div>
+        <div class="footer-bottom d-flex flex-column flex-sm-row justify-content-between align-items-center gap-2">
+          <p class="small mb-0">© <span id="currentYear">2026</span> <span data-shop-field="SHOP_NAME">Store</span>. All rights reserved.</p>
+          <p class="small mb-0">Orders are confirmed directly via WhatsApp. Sample catalog prices must be updated before live launch.</p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Sticky Mobile Cart Bar -->
+    <div class="mobile-cart-bar d-lg-none d-none" id="mobileCartBar" role="region" aria-label="Shopping cart summary">
+      <div class="d-flex align-items-center justify-content-between gap-3">
+        <div class="d-flex align-items-center gap-2 min-w-0">
+          <span class="mobile-cart-icon">
+            <i class="bi bi-bag-check-fill" aria-hidden="true"></i>
+          </span>
+          <div class="min-w-0 lh-sm">
+            <div class="small text-white-75"><span data-cart-count>0</span> item(s) in cart</div>
+            <div class="fw-bold text-white" data-cart-total>₹0</div>
+          </div>
+        </div>
+        <button
+          type="button"
+          class="btn btn-light btn-sm rounded-pill px-3 fw-bold text-brand flex-shrink-0"
+          data-bs-toggle="offcanvas"
+          data-bs-target="#cartOffcanvas"
+          aria-controls="cartOffcanvas"
+        >
+          View Cart <i class="bi bi-arrow-right ms-1" aria-hidden="true"></i>
+        </button>
+      </div>
+    </div>
+
+    <!-- Shopping Cart Offcanvas Drawer -->
+    <div
+      class="offcanvas offcanvas-end cart-offcanvas"
+      tabindex="-1"
+      id="cartOffcanvas"
+      aria-labelledby="cartOffcanvasLabel"
+    >
+      <div class="offcanvas-header border-bottom">
+        <div>
+          <h2 class="offcanvas-title h5 fw-bold mb-0" id="cartOffcanvasLabel">Your Shopping Cart</h2>
+          <p class="small text-secondary mb-0"><span data-cart-count>0</span> item(s) selected</p>
+        </div>
+        <button type="button" class="btn-close shadow-none" data-bs-dismiss="offcanvas" aria-label="Close cart"></button>
+      </div>
+      <div class="offcanvas-body d-flex flex-column p-0">
+        <!-- Unavailable items notice -->
+        <div class="alert alert-warning rounded-0 mb-0 small d-none border-0" id="cartWarningBanner" role="alert">
+          <div class="d-flex align-items-start gap-2">
+            <i class="bi bi-exclamation-circle-fill mt-1" aria-hidden="true"></i>
+            <span id="cartWarningText"></span>
+          </div>
+        </div>
+
+        <!-- Cart Items List -->
+        <div class="cart-items-container flex-grow-1 p-3" id="cartItemsList"></div>
+
+        <!-- Empty Cart State -->
+        <div class="empty-cart-state flex-grow-1 d-flex flex-column align-items-center justify-content-center text-center p-4 d-none" id="emptyCartState">
+          <div class="empty-state-icon mb-3">
+            <i class="bi bi-bag" aria-hidden="true"></i>
+          </div>
+          <h3 class="h6 fw-bold mb-1">Your cart is empty</h3>
+          <p class="small text-secondary mb-4">Add everyday essentials from our catalog to start your WhatsApp order.</p>
+          <button type="button" class="btn btn-brand rounded-pill px-4" data-bs-dismiss="offcanvas">
+            Continue Shopping
+          </button>
+        </div>
+
+        <!-- Cart Summary Footer -->
+        <div class="cart-footer border-top p-3 bg-white" id="cartSummaryFooter">
+          <div class="d-flex justify-content-between align-items-center small text-secondary mb-1">
+            <span>Total Items</span>
+            <span class="fw-semibold text-dark" data-cart-count>0</span>
+          </div>
+          <div class="d-flex justify-content-between align-items-center mb-3">
+            <span class="fw-bold">Grand Total</span>
+            <span class="h5 fw-extrabold text-brand mb-0" data-cart-total>₹0</span>
+          </div>
+          <button type="button" class="btn btn-whatsapp w-100 rounded-pill py-2 fw-bold" id="proceedCheckoutBtn">
+            <i class="bi bi-whatsapp me-2" aria-hidden="true"></i>Proceed to Order
+          </button>
+          <button type="button" class="btn btn-link w-100 btn-sm text-secondary mt-1 text-decoration-none" data-bs-dismiss="offcanvas">
+            Continue Shopping
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Product Details Modal -->
+    <div
+      class="modal fade"
+      id="productDetailModal"
+      tabindex="-1"
+      aria-labelledby="productDetailTitle"
+      aria-hidden="true"
+    >
+      <div class="modal-dialog modal-dialog-centered modal-lg">
+        <div class="modal-content border-0 rounded-4 overflow-hidden shadow-lg">
+          <button
+            type="button"
+            class="btn-close modal-close-floating shadow-sm"
+            data-bs-dismiss="modal"
+            aria-label="Close product details"
+          ></button>
+          <div class="row g-0">
+            <div class="col-12 col-md-5 modal-img-col d-flex align-items-center justify-content-center p-4">
+              <img
+                src="images/placeholder-product.svg"
+                alt=""
+                id="detailImage"
+                class="modal-product-img"
+              />
+            </div>
+            <div class="col-12 col-md-7 p-4 d-flex flex-column">
+              <div class="d-flex flex-wrap align-items-center gap-2 mb-2">
+                <span class="badge rounded-pill bg-mint text-brand fw-semibold" id="detailCategory">Category</span>
+                <span class="badge rounded-pill" id="detailAvailability">In Stock</span>
+                <span class="badge rounded-pill bg-warning-subtle text-warning-emphasis d-none" id="detailFeatured">
+                  <i class="bi bi-star-fill me-1" aria-hidden="true"></i>Featured
+                </span>
+              </div>
+              <h2 class="h4 fw-bold mb-2" id="detailTitle">Product Name</h2>
+              <div class="d-flex align-items-baseline gap-2 mb-3">
+                <span class="h3 fw-extrabold text-brand mb-0" id="detailPrice">₹0</span>
+                <span class="small text-secondary">Incl. taxes</span>
+              </div>
+              <p class="text-secondary small mb-4 flex-grow-1" id="detailDescription"></p>
+              <div class="border-top pt-3 mt-auto">
+                <div class="d-flex flex-wrap align-items-center gap-3">
+                  <div class="qty-stepper qty-stepper-lg" aria-label="Select quantity">
+                    <button type="button" class="qty-btn" id="detailQtyMinus" aria-label="Decrease quantity">
+                      <i class="bi bi-dash" aria-hidden="true"></i>
+                    </button>
+                    <input
+                      type="number"
+                      class="qty-input"
+                      id="detailQtyInput"
+                      value="1"
+                      min="1"
+                      max="99"
+                      aria-label="Quantity"
+                    />
+                    <button type="button" class="qty-btn" id="detailQtyPlus" aria-label="Increase quantity">
+                      <i class="bi bi-plus" aria-hidden="true"></i>
+                    </button>
+                  </div>
+                  <button type="button" class="btn btn-brand rounded-pill px-4 flex-grow-1 py-2 fw-bold" id="detailAddToCartBtn">
+                    <i class="bi bi-bag-plus me-2" aria-hidden="true"></i>Add to Cart
+                  </button>
+                </div>
+                <p class="small text-secondary mb-0 mt-2">
+                  Product ID: <span class="fw-medium" id="detailId">—</span>
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Checkout & WhatsApp Order Modal -->
+    <div
+      class="modal fade"
+      id="checkoutModal"
+      tabindex="-1"
+      aria-labelledby="checkoutModalLabel"
+      aria-hidden="true"
+    >
+      <div class="modal-dialog modal-dialog-centered modal-lg modal-dialog-scrollable">
+        <div class="modal-content border-0 rounded-4 shadow-lg">
+          <div class="modal-header border-bottom">
+            <div>
+              <h2 class="modal-title h5 fw-bold mb-0" id="checkoutModalLabel">Complete Your Order on WhatsApp</h2>
+              <p class="small text-secondary mb-0">Enter delivery details to prepare your itemized order message</p>
+            </div>
+            <button type="button" class="btn-close shadow-none" data-bs-dismiss="modal" aria-label="Close checkout"></button>
+          </div>
+
+          <div class="modal-body p-3 p-md-4">
+            <!-- Step 1: Customer Form -->
+            <div id="checkoutFormStep">
+              <div class="row g-4">
+                <div class="col-12 col-md-7">
+                  <form id="checkoutForm" novalidate>
+                    <div class="mb-3">
+                      <label for="customerName" class="form-label small fw-semibold">Full Name <span class="text-danger">*</span></label>
+                      <input
+                        type="text"
+                        class="form-control"
+                        id="customerName"
+                        name="customerName"
+                        placeholder="e.g. Rahul Sharma"
+                        required
+                        minlength="2"
+                        maxlength="80"
+                        autocomplete="name"
+                      />
+                      <div class="invalid-feedback" id="customerNameError">Please enter your full name (at least 2 characters).</div>
+                    </div>
+
+                    <div class="mb-3">
+                      <label for="customerPhone" class="form-label small fw-semibold">Mobile Number <span class="text-danger">*</span></label>
+                      <div class="input-group has-validation">
+                        <span class="input-group-text bg-light text-secondary small">+91</span>
+                        <input
+                          type="tel"
+                          class="form-control"
+                          id="customerPhone"
+                          name="customerPhone"
+                          placeholder="10-digit mobile number"
+                          inputmode="numeric"
+                          required
+                          maxlength="18"
+                          autocomplete="tel-national"
+                        />
+                        <div class="invalid-feedback" id="customerPhoneError">Please enter a valid 10-digit Indian mobile number.</div>
+                      </div>
+                    </div>
+
+                    <div class="mb-3">
+                      <label for="customerAddress" class="form-label small fw-semibold">Delivery Address <span class="text-danger">*</span></label>
+                      <textarea
+                        class="form-control"
+                        id="customerAddress"
+                        name="customerAddress"
+                        rows="3"
+                        placeholder="House/Flat no., building, street, landmark, area"
+                        required
+                        minlength="5"
+                        maxlength="300"
+                        autocomplete="street-address"
+                      ></textarea>
+                      <div class="invalid-feedback" id="customerAddressError">Please enter your delivery address (at least 5 characters).</div>
+                    </div>
+
+                    <div class="mb-3">
+                      <label for="customerNotes" class="form-label small fw-semibold">Order Notes <span class="text-secondary fw-normal">(Optional)</span></label>
+                      <textarea
+                        class="form-control"
+                        id="customerNotes"
+                        name="customerNotes"
+                        rows="2"
+                        placeholder="Preferred delivery time, substitutions, landmark notes…"
+                        maxlength="300"
+                      ></textarea>
+                    </div>
+
+                    <div class="alert alert-light border small d-flex align-items-start gap-2 mb-3">
+                      <i class="bi bi-info-circle text-brand mt-1" aria-hidden="true"></i>
+                      <span>
+                        Clicking the button below opens WhatsApp with your complete order ready.
+                        <strong>Please tap Send inside WhatsApp</strong> to place your order with
+                        <span data-shop-field="SHOP_NAME">the store</span>.
+                      </span>
+                    </div>
+
+                    <button type="submit" class="btn btn-whatsapp w-100 rounded-pill py-2 fw-bold" id="placeWhatsappOrderBtn">
+                      <i class="bi bi-whatsapp me-2" aria-hidden="true"></i>Place Order on WhatsApp
+                    </button>
+                  </form>
+                </div>
+
+                <!-- Order Summary Column -->
+                <div class="col-12 col-md-5">
+                  <div class="order-summary-card">
+                    <h3 class="h6 fw-bold mb-3 d-flex justify-content-between align-items-center">
+                      <span>Order Summary</span>
+                      <span class="badge rounded-pill bg-mint text-brand"><span data-cart-count>0</span> items</span>
+                    </h3>
+                    <div class="order-summary-list" id="checkoutSummaryItems"></div>
+                    <div class="border-top pt-3 mt-3">
+                      <div class="d-flex justify-content-between small text-secondary mb-1">
+                        <span>Total Items</span>
+                        <span class="fw-semibold text-dark" data-cart-count>0</span>
+                      </div>
+                      <div class="d-flex justify-content-between align-items-center">
+                        <span class="fw-bold">Grand Total</span>
+                        <span class="h5 fw-extrabold text-brand mb-0" data-cart-total>₹0</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Step 2: Explicit Confirmation Flow (NEVER clears cart automatically!) -->
+            <div id="checkoutConfirmStep" class="d-none">
+              <div class="text-center mb-4">
+                <div class="confirm-icon-circle mx-auto mb-3">
+                  <i class="bi bi-whatsapp" aria-hidden="true"></i>
+                </div>
+                <h3 class="h5 fw-bold mb-2">WhatsApp is Ready — Please Send Your Message</h3>
+                <p class="small text-secondary mx-auto mb-0 confirm-desc">
+                  Your order has <strong>not</strong> been placed yet. Make sure you tap <strong>Send</strong> inside WhatsApp
+                  so <span data-shop-field="SHOP_NAME">the store</span> receives it.
+                </p>
+              </div>
+
+              <div class="message-preview-box mb-3">
+                <div class="d-flex justify-content-between align-items-center mb-2">
+                  <span class="small fw-semibold text-secondary">Formatted Order Message</span>
+                  <button type="button" class="btn btn-sm btn-outline-secondary rounded-pill px-3 py-1" id="copyOrderMsgBtn">
+                    <i class="bi bi-clipboard me-1" aria-hidden="true"></i>Copy Message
+                  </button>
+                </div>
+                <pre class="order-preview-pre mb-0" id="orderMessagePreview"></pre>
+              </div>
+
+              <div class="alert alert-warning small d-none mb-3" id="longOrderNotice" role="note">
+                <i class="bi bi-info-circle me-1" aria-hidden="true"></i>
+                This is a large order. If WhatsApp trims any text on your device, tap <strong>Copy Message</strong> above and paste it directly into your chat with the store.
+              </div>
+
+              <div class="d-grid gap-2 mb-3">
+                <a
+                  href="#"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn-whatsapp rounded-pill py-2 fw-bold"
+                  id="reopenWhatsappLink"
+                >
+                  <i class="bi bi-box-arrow-up-right me-2" aria-hidden="true"></i>Open WhatsApp Again
+                </a>
+              </div>
+
+              <div class="border-top pt-3 d-flex flex-column flex-sm-row gap-2 justify-content-between align-items-stretch align-items-sm-center">
+                <button type="button" class="btn btn-outline-secondary rounded-pill px-4" id="keepCartBtn">
+                  Keep Cart &amp; Go Back
+                </button>
+                <button type="button" class="btn btn-brand rounded-pill px-4 fw-semibold" id="confirmClearCartBtn">
+                  <i class="bi bi-check2-circle me-1" aria-hidden="true"></i>I've Sent It — Clear Cart
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Toast Notification -->
+    <div class="toast-container position-fixed bottom-0 start-0 p-3 toast-layer" aria-live="polite" aria-atomic="true">
+      <div id="appToast" class="toast align-items-center border-0 rounded-3 shadow-lg" role="status">
+        <div class="d-flex">
+          <div class="toast-body d-flex align-items-center gap-2" id="appToastBody"></div>
+          <button type="button" class="btn-close btn-close-white me-2 m-auto" data-bs-dismiss="toast" aria-label="Close notification"></button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Centralized Store Config -->
+    <script src="config/store-config.js"></script>
+
+    <!-- Bootstrap 5 JS Bundle -->
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+      crossorigin="anonymous"
+    ></script>
+
+    <!-- Application Modules -->
+    <script src="js/products.js"></script>
+    <script src="js/cart.js"></script>
+    <script src="js/whatsapp.js"></script>
+    <script src="js/checkout.js"></script>
+    <script src="js/app.js"></script>
+  </body>
+</html>

@@ -1,0 +1,21 @@
+# Generated during build from canonical config/store-config.js
+public/config/
+
+# Dependencies & tooling
+node_modules/
+.netlify/
+.vscode/
+.idea/
+
+# Python / Playwright artifacts
+__pycache__/
+*.pyc
+tests/screenshots/
+test-results/
+playwright-report/
+
+# Logs & OS files
+*.log
+.DS_Store
+Thumbs.db
+desktop.ini

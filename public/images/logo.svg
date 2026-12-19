@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Store Logo">
+  <defs>
+    <linearGradient id="brandBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#118059"/>
+      <stop offset="100%" stop-color="#094A34"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="16" fill="url(#brandBg)"/>
+  <path d="M22 25v-3a10 10 0 0 1 20 0v3" fill="none" stroke="#D1FAE5" stroke-width="3.6" stroke-linecap="round"/>
+  <path d="M16 24h32l-2.6 24.4a4.5 4.5 0 0 1-4.5 4H23.1a4.5 4.5 0 0 1-4.5-4L16 24Z" fill="#FFFFFF"/>
+  <path d="M25.5 36.5l4.2 4.2 9-9" fill="none" stroke="#0E6F4E" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
